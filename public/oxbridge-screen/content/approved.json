@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-11-25",
-  "edition": "2026-11-25 review v1",
+  "content_date": "2026-12-01",
+  "edition": "2026-12-01 review v3",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,171 +12,171 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "11月25日\n每日简报",
+    "headline": "12月1日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "dry-ultrasound-interface-20261125",
-        "category": "物理 · 声学",
-        "headline": "不用湿凝胶，怎样把超声波送进皮肤？",
-        "headline_en": "How can a dry layer carry ultrasound into the skin?",
-        "summary": "MIT 11月19日介绍一种干燥、可拉伸的聚合物材料。像瓶刷的侧链减少分子纠缠，让超声波穿过时少损失能量。仿组织模型连续成像约9天，志愿者骑行测试约30分钟。这是在改进探头与皮肤的连接层，仍是研究原型。",
-        "summary_en": "On 19 November, MIT described a dry, stretchable polymer layer for ultrasound. Bottlebrush-shaped molecules reduce chain entanglement and the energy lost as sound passes through. A tissue-mimicking model was imaged continuously for about nine days, and a volunteer was tested during a 30-minute bike ride. The work targets the link between probe and skin; it remains a research prototype.",
+        "id": "terra-aster-20261201",
+        "category": "地球科学 · 遥感",
+        "headline": "两张照片，怎样量出峡谷有多深？",
+        "headline_en": "How can two images reveal a canyon’s depth?",
+        "summary": "NASA 计划于 12 月 1 日结束 Terra 卫星的科学数据采集。它的 ASTER 仪器在同一次飞越中向下和向后拍摄。配对两张图上的同一点，就能用三角测量算出地面高度。",
+        "summary_en": "NASA plans to end Terra’s science data collection on 1 December. Its ASTER instrument took downward and backward views on the same pass. Matching points in the two images lets scientists triangulate their elevation.",
         "source": {
-          "name": "MIT / Science",
-          "url": "https://news.mit.edu/2026/ultrasound-imaging-without-gel-1119",
+          "name": "NASA / JPL",
+          "url": "https://www.jpl.nasa.gov/images/pia14897-a-spacebirds-eye-view-of-the-grand-canyon-from-nasas-terra-spacecraft/",
           "published": "2026-11-19"
         },
         "accent": "gold"
       },
       {
-        "id": "shared-meaning-brain-20261125",
-        "category": "生物 · 语言与大脑",
-        "headline": "听不同语言，大脑怎样表达相近的意思？",
-        "headline_en": "How does the brain represent meaning across languages?",
-        "summary": "11月23日，MIT介绍了涉及21种语言的脑成像研究。研究者把句子转成多语言模型的数字表示，再预测脑活动；用一种语言训练的模型，也能预测另一种语言的部分反应。这支持不同语言共享某些意义处理方式，不表示所有语言或大脑完全相同。",
-        "summary_en": "MIT reported on 23 November a brain-imaging study covering 21 languages. Researchers used numerical representations from a multilingual language model to predict brain activity. A model trained on one language also predicted responses in another. The result supports some shared processing of meaning across languages; it does not show that all languages or brains work identically.",
+        "id": "rice-co2-light-20261116",
+        "category": "化学 · 催化",
+        "headline": "光能把二氧化碳拆开吗？",
+        "headline_en": "Can light split carbon dioxide?",
+        "summary": "11 月 16 日在线发表的实验用铜纳米颗粒吸收可见光，在钌催化位点把二氧化碳转成化工原料一氧化碳。氧化铈暂时捕获分离出来的氧，减少它与一氧化碳重新结合。",
+        "summary_en": "In an experiment published online on 16 November, copper nanoparticles absorbed visible light. At ruthenium reaction sites, carbon dioxide was converted into carbon monoxide, a chemical feedstock. Cerium oxide temporarily captured the released oxygen, limiting recombination.",
         "source": {
-          "name": "MIT / Nature Neuroscience",
-          "url": "https://news.mit.edu/2026/many-languages-one-common-neural-code-1123",
-          "published": "2026-11-23"
+          "name": "Rice University / PNAS",
+          "url": "https://news.rice.edu/news/2026/rice-breakthrough-research-uses-visible-light-turn-carbon-dioxide-valuable-industrial",
+          "published": "2026-11-16"
         },
         "accent": "aqua"
       },
       {
-        "id": "four-colour-algorithm-20261123",
-        "category": "计算机",
-        "headline": "给地图配四色，怎样更快？",
-        "headline_en": "How fast can we colour a map?",
-        "summary": "平面地图只需四种颜色，就能让共用一段边界的区域颜色不同。11 月 13 日，日本国立信息学研究所公布，一种近线性配色算法获 FOCS 最佳论文奖。同一团队在另一篇预印本中让多次换色共用一次准备，把算法的计算量降到随区域数线性增长。",
-        "summary_en": "Four colours suffice if regions sharing a stretch of border must differ. On 13 November, Japan’s National Institute of Informatics announced a FOCS Best Paper Award for a near-linear colouring algorithm. In a separate preprint, the team reuses the same setup for several colour swaps so that the work grows at most in proportion to the number of regions.",
+        "id": "mit-code-sharing-20261119",
+        "category": "计算机 · 可重复性",
+        "headline": "公开代码，就能重现论文结果吗？",
+        "headline_en": "Does sharing code make a result reproducible?",
+        "summary": "MIT 团队 11 月 19 日介绍了对近 4,000 篇临床预测研究的审查：约八分之一报告共享了代码。有链接也不一定跑得起来；软件版本和缺失数据的处理方式，都会影响别人能否复查结果。",
+        "summary_en": "On 19 November, MIT described a review of nearly 4,000 clinical prediction studies. About one in eight reported sharing code. A link alone is not enough: software versions and how missing data were handled can affect whether others can reproduce the result.",
         "source": {
-          "name": "NII / arXiv",
-          "url": "https://www.nii.ac.jp/en/news/release/2026/1113.html",
-          "published": "2026-11-13"
+          "name": "MIT",
+          "url": "https://news.mit.edu/2026/ai-helps-researchers-investigate-how-medical-studies-share-code-1119",
+          "published": "2026-11-19"
         },
         "accent": "coral"
       },
       {
-        "id": "earthcare-rain-clouds-20261123",
-        "category": "地球科学",
-        "headline": "下雨怎样拆开海上的“遮阳棚”？",
-        "headline_en": "How can rain break up the ocean’s sunshade?",
-        "summary": "海上的大片低云会把阳光反射回太空。欧洲航天局 11 月 19 日介绍，EarthCARE 的观测支持这样一个解释：雨滴会带走空气中帮助形成云滴的微粒。剩下的云滴更容易长大成雨滴，雨于是下得更多。连续云层变得破碎，更多阳光就能照到海面。",
-        "summary_en": "Bright sheets of low cloud reflect sunlight back into space. On 19 November, ESA reported EarthCARE observations supporting an explanation: rain removes particles that help cloud droplets form. The remaining droplets can grow larger and produce more rain. As the cloud sheet breaks up, more sunlight reaches the ocean.",
+        "id": "barley-hybridisation-20261118",
+        "category": "生物 · 演化",
+        "headline": "大麦的演化史，为什么不像一棵树？",
+        "headline_en": "Why isn’t barley’s evolutionary history a simple tree?",
+        "summary": "研究者比较大麦属不同物种的染色体，在一些 DNA 片段中找到古代杂交的线索。物种分开演化后还可能交换遗传物质，因此同一基因组的不同片段，可能记录着不同的祖先关系。",
+        "summary_en": "Comparing chromosomes across barley species revealed DNA segments with signs of ancient hybridisation. Species can exchange genetic material after diverging, so different parts of a genome can tell different stories about ancestry.",
         "source": {
-          "name": "ESA / EarthCARE",
-          "url": "https://www.esa.int/articles/about-us/directorates/earth-observation-programmes/futureeo/earthcare/rain-breaks-up-earth-s-natural-sunshades",
-          "published": "2026-11-19"
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11332-7",
+          "published": "2026-11-18"
         },
         "accent": "gold"
       },
       {
-        "id": "curved-battery-drone-leg-20261124",
-        "category": "材料",
-        "headline": "无人机的支架里也能装电池吗？",
-        "headline_en": "Could a drone store energy in its landing gear?",
-        "summary": "11 月 18 日，韩国科学技术院介绍了一种能弯曲的锂硫电池电极。研究团队把纳米线直接长在柔软、导电的碳布上，再把做成的电池装进弯曲的无人机支架部件，成功点亮了一盏 LED。",
-        "summary_en": "On 18 November, KAIST described a bendable lithium–sulfur battery electrode. The team grew nanowires directly on flexible, conductive carbon cloth. They fitted a cell made with the electrode into a curved drone-leg component and used it to light an LED.",
+        "id": "hera-dimorphos-20261125",
+        "category": "天文 · 行星防御",
+        "headline": "飞船撞上小行星，改变的只有轨道吗？",
+        "headline_en": "Does a spacecraft impact change more than an asteroid’s orbit?",
+        "summary": "2022 年，NASA 的 DART 撞击小行星 Dimorphos，使它绕伴星一圈的时间缩短了约 33 分钟。欧洲航天局 11 月 25 日公布的 Hera 近照显示：撞击面被压平，撞坑横跨小行星全宽，它还在翻滚。",
+        "summary_en": "In 2022, NASA’s DART impact shortened the time Dimorphos takes to orbit its companion by about 33 minutes. Close-up images from ESA’s Hera, released on 25 November, show a flattened side with a crater spanning the asteroid’s width. The asteroid is also tumbling.",
         "source": {
-          "name": "KAIST",
-          "url": "https://kaist.ac.kr/site/newsen/html/news/?GotoPage=1&mng_no=69670&mode=V&skey=college&sval=college+of+e",
-          "published": "2026-11-18"
+          "name": "ESA / Hera",
+          "url": "https://www.esa.int/articles/about-us/directorates/operations/space-safety/hera/hera-reveals-stadium-sized-asteroid-crater-left-after-spacecraft-impact",
+          "published": "2026-11-25"
         },
         "accent": "aqua"
       },
       {
-        "id": "webb-casa-dust-shells-20261125",
-        "category": "天文 · 恒星演化",
-        "headline": "爆炸后的尘埃，能记录恒星生前的变化吗？",
-        "headline_en": "Can dust record changes inside a star before it exploded?",
-        "summary": "NASA 11月23日介绍韦布对仙后座A的观测：不同区域分别以二氧化硅或碳尘为主。爆炸前，恒星不同燃烧层若发生混合，会改变抛出物的成分；尘埃因此能检验恒星演化模型。观测支持这种“层合并”解释，并非直接看见爆炸前的过程。",
-        "summary_en": "On 23 November, NASA reported Webb observations of Cassiopeia A, with silica-rich and carbon-rich dust in different regions. Mixing between a star’s burning layers before its explosion would change the material thrown out. Dust composition can therefore test models of stellar evolution. The observations support this shell-merger explanation; they do not directly show the star’s interior before the explosion.",
+        "id": "europa-clipper-earth-flyby-20261201",
+        "category": "物理 · 航天",
+        "headline": "飞向木星，为什么要绕回地球？",
+        "headline_en": "Why fly past Earth on the way to Jupiter?",
+        "summary": "北京时间 12 月 4 日凌晨，欧罗巴快船号预计从距地表约 3,200 公里处掠过。地球的引力会改变探测器的飞行方向，使它相对太阳加速；团队也会借这次机会校准仪器。",
+        "summary_en": "Early on 4 December, Beijing time, Europa Clipper is due to pass about 3,200 km above Earth. Earth’s gravity will redirect the spacecraft and increase its speed relative to the Sun. The team will also use the flyby to calibrate instruments.",
         "source": {
-          "name": "NASA / Webb",
-          "url": "https://science.nasa.gov/missions/webb/nasas-webb-shows-how-supernova-dust-chronicles-star-evolution/",
-          "published": "2026-11-23"
+          "name": "NASA / JPL",
+          "url": "https://www.jpl.nasa.gov/news/nasas-europa-clipper-zooming-by-earth-on-way-to-jupiters-icy-moon/",
+          "published": "2026-11-25"
         },
         "accent": "coral"
       }
     ]
   },
   "weekly": {
-    "week": "2026-W48",
-    "previous_week": "2026-W47",
+    "week": "2026-W49",
+    "previous_week": "2026-W48",
     "previous_answers": [
       {
-        "id": "answer-reasoning-wrong-labels-2026-w47",
-        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "headline": "三个不透明盒子分别装着两个红球、两个蓝球、一红一蓝。写着「两红」「两蓝」「一红一蓝」的三个标签都贴错了。你只能选一个盒子、不看里面摸出一个球。怎样确定三个盒子里各装了什么？",
-        "headline_en": "Three opaque boxes contain two red balls, two blue balls, and one of each, respectively. The three labels, “two red”, “two blue” and “one of each”, are all wrong. You may choose one box and draw one ball without looking inside. How can you identify the contents of all three boxes?",
+        "headline": "下午 3:30，钟面上时针和分针之间较小的夹角是多少？请说明理由。",
+        "headline_en": "At 3:30 p.m., what is the smaller angle between the hour and minute hands? Explain your reasoning.",
         "visual": "question",
         "accent": "gold",
-        "result": "盒子标签全错了。",
-        "result_en": "Wrong labels.",
-        "explanation": "从贴着「一红一蓝」的盒子摸一个球。这盒不可能是混装，摸到什么颜色，整盒就是什么颜色。剩下两盒再按「标签都错」排除即可。",
-        "explanation_en": "Draw from the box labelled “one of each”. It cannot be mixed, so the colour drawn identifies both balls. Use the other two wrong labels to place the remaining contents.",
-        "subject": "W47 · 盒子标签全错了。",
-        "subject_en": "W47 · Wrong labels."
+        "id": "answer-reasoning-moving-hour-hand-2026-w48",
+        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
+        "result": "75°。",
+        "result_en": "75°.",
+        "explanation": "3:30 分针指向 6，时针已走到 3 和 4 的中间，相差 2.5 大格。",
+        "explanation_en": "The minute hand points at 6; the hour hand is halfway from 3 to 4. They are 2.5 hour marks apart.",
+        "subject": "W48 · 时针走了多远？",
+        "subject_en": "W48 · The moving hour hand."
       },
       {
-        "id": "answer-data-weighted-hit-rates-2026-w47",
-        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "headline": "近投时，甲投 10 中 9，乙投 100 中 80；远投时，甲投 100 中 20，乙投 10 中 1。每个距离分别看，谁的命中率更高？把每人的近投和远投合起来算，又是谁更高？为什么排名会变？",
-        "headline_en": "At short range, A makes 9 of 10 shots and B makes 80 of 100. At long range, A makes 20 of 100 and B makes 1 of 10. Who has the higher hit rate at each distance? Who leads when each player’s shots are combined, and why does the ranking change?",
+        "headline": "两人轮流从桌上的 22 枚筹码中拿走 1、2 或 3 枚。拿走最后一枚的人获胜。先手第一步该拿几枚，才能保证获胜？接下来该怎么拿？",
+        "headline_en": "Two players take turns removing 1, 2 or 3 of the 22 counters on a table. Whoever takes the last counter wins. How many should the first player take to guarantee a win, and what should they do on later turns?",
         "visual": "question",
         "accent": "aqua",
-        "result": "谁的命中率更高？",
-        "result_en": "Who has the higher hit rate?",
-        "explanation": "甲近投 90% 对 80%，远投 20% 对 10%，两个距离都领先。合并后，乙是 81/110，甲是 29/110。乙的大多数球是较容易的近投，甲的大多数球是较难的远投，所以总排名反转。",
-        "explanation_en": "A leads at both distances: 90% versus 80%, then 20% versus 10%. Combined, B leads 81/110 to 29/110. B took mostly easier short shots, while A took mostly harder long shots, reversing the overall ranking.",
-        "subject": "W47 · 谁的命中率更高？",
-        "subject_en": "W47 · Who has the higher hit rate?"
+        "id": "answer-strategy-22-counters-2026-w48",
+        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
+        "result": "先拿 2 枚。",
+        "result_en": "Take 2 first.",
+        "explanation": "留下 20 枚，之后每回合让两人的取数合计为 4。",
+        "explanation_en": "Leave 20, then take enough to make each pair of moves total 4.",
+        "subject": "W48 · 22 枚筹码。",
+        "subject_en": "W48 · 22 counters."
       },
       {
-        "id": "answer-geometry-four-corners-2026-w47",
-        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "headline": "校园里有一块长 8 米、宽 6 米的长方形空地。要在空地内选一点作为补给站，使它到四个角的直线距离之和尽可能小。最小值是多少？能达到最小值的位置只有一个吗？请证明。",
-        "headline_en": "A rectangular school courtyard is 8 m by 6 m. Place a supply station inside it so that the sum of its straight-line distances to the four corners is as small as possible. What is the minimum, and is the location unique? Prove it.",
+        "headline": "在 7×7 的方格中画两条直线。只数被直线穿过内部的小格，同一格最多数一次。最多能数到几格？请给出一种画法，并证明不能更多。",
+        "headline_en": "Draw two straight lines across a 7 × 7 grid. Count only cells whose interiors are crossed, and count each cell once. What is the largest possible total? Show how to achieve it and prove it cannot be beaten.",
         "visual": "question",
         "accent": "coral",
-        "result": "到四个角的路。",
-        "result_en": "To the four corners.",
-        "explanation": "到一对对角的距离之和，至少是对角线长 10 米。两对加起来至少 20 米。只有选点同时落在两条对角线上才能同时取等，所以中心是唯一最优点。",
-        "explanation_en": "The distances to a pair of opposite corners add to at least the 10 m diagonal. Both pairs give a lower bound of 20 m. Equality requires the station to lie on both diagonals, so the centre is the unique optimum.",
-        "subject": "W47 · 到四个角的路。",
-        "subject_en": "W47 · To the four corners."
+        "id": "answer-geometry-two-lines-grid-2026-w48",
+        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
+        "result": "25 格。",
+        "result_en": "25 cells.",
+        "explanation": "每条线最多穿过 13 格；若两条都达到 13 格，则同斜向会共用角格，异斜向必相交，也至少共用一格。以左下角为原点，两条线 100y = 72x + 97 和 100y = −103x + 711 各穿过 13 格，只共用中央一格。",
+        "explanation_en": "Each line crosses at most 13. Two lines that reach 13 in the same diagonal direction share corner cells. In opposite directions they cross and share at least one cell. The lines 100y = 72x + 97 and 100y = −103x + 711, with the origin at the lower left, each cross 13 and share only the centre cell.",
+        "subject": "W48 · 两条直线穿过几格？",
+        "subject_en": "W48 · Two lines through a grid."
       }
     ],
     "challenges": [
       {
-        "id": "reasoning-moving-hour-hand-2026-w48",
-        "headline": "下午 3:30，钟面上时针和分针之间较小的夹角是多少？请说明理由。",
-        "headline_en": "At 3:30 p.m., what is the smaller angle between the hour and minute hands? Explain your reasoning.",
-        "subject": "入门 · 时针走了多远？",
-        "subject_en": "Starter · The moving hour hand.",
+        "id": "digits-reverse-and-add-2026-w49",
+        "headline": "把一个两位数的十位和个位对调，再与原数相加。例如，23＋32＝55。找出所有使这个和成为完全平方数的两位数。",
+        "headline_en": "Reverse the digits of a two-digit number and add the result to the original, as in 23 + 32 = 55. Find all two-digit numbers for which the sum is a perfect square.",
+        "subject": "入门 · 倒过来加",
+        "subject_en": "Starter · Reverse and Add",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 经典方法，非试卷摘录",
         "visual": "question",
         "accent": "gold"
       },
       {
-        "id": "strategy-22-counters-2026-w48",
-        "headline": "两人轮流从桌上的 22 枚筹码中拿走 1、2 或 3 枚。拿走最后一枚的人获胜。先手第一步该拿几枚，才能保证获胜？接下来该怎么拿？",
-        "headline_en": "Two players take turns removing 1, 2 or 3 of the 22 counters on a table. Whoever takes the last counter wins. How many should the first player take to guarantee a win, and what should they do on later turns?",
-        "subject": "挑战 · 22 枚筹码。",
-        "subject_en": "Challenge · 22 counters.",
+        "id": "strategy-monitor-desks-2026-w49",
+        "headline": "5 张课桌排成一列。选一些课桌设值日岗，每个岗照看本桌及紧邻的桌子。要让每张桌都被照看，共有多少种选法？",
+        "headline_en": "Five desks stand in a row. A monitor at a chosen desk covers that desk and its immediate neighbours. How many choices of desks cover all five?",
+        "subject": "挑战 · 一排课桌怎么照看？",
+        "subject_en": "Challenge · Cover a row of desks.",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 经典方法，非试卷摘录",
         "visual": "question",
         "accent": "aqua"
       },
       {
-        "id": "geometry-two-lines-grid-2026-w48",
-        "headline": "在 7×7 的方格中画两条直线。只数被直线穿过内部的小格，同一格最多数一次。最多能数到几格？请给出一种画法，并证明不能更多。",
-        "headline_en": "Draw two straight lines across a 7 × 7 grid. Count only cells whose interiors are crossed, and count each cell once. What is the largest possible total? Show how to achieve it and prove it cannot be beaten.",
-        "subject": "拓展 · 两条直线穿过几格？",
-        "subject_en": "Stretch · Two lines through a grid.",
+        "id": "reasoning-monotone-heights-2026-w49",
+        "headline": "10 人排成一列，身高各不相同。从左到右挑出 4 人（不必相邻），能否保证他们的身高依次上升或依次下降？如果只有 9 人呢？",
+        "headline_en": "Ten people of different heights stand in a line. Can you always pick four, in their original order but not necessarily consecutive, whose heights strictly increase or strictly decrease? What if there are only nine?",
+        "subject": "拓展 · 身高队列。",
+        "subject_en": "Stretch · Heights in a line.",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 经典方法，非试卷摘录",
         "visual": "question",
@@ -187,17 +187,17 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-11-25 review v1"
+      "edition": "2026-12-01 review v3"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-11-25 review v1"
+      "edition": "2026-12-01 review v3"
     },
     "publication_record": {
-      "recorded_at": "2026-11-24T14:49:41.020853+00:00",
-      "approved_edition": "2026-11-25 review v1",
-      "approved_source_sha256": "dd200c8f3480df4e89232b0f207aa6d2a0b8a0d874ff2bc5c191fe1df3013f39",
-      "approved_source_bytes": 14253
+      "recorded_at": "2026-12-01T07:47:42+00:00",
+      "approved_edition": "2026-12-01 review v3",
+      "approved_source_sha256": "4265fd45a5036bb264efdf8514bca9c926af70ccfb6e6d7a9320231fe5d2e0ef",
+      "approved_source_bytes": 12342
     }
   }
 }
