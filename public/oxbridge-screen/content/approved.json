@@ -3,7 +3,7 @@
   "status": "approved",
   "demo": false,
   "content_date": "2026-12-11",
-  "edition": "2026-12-11 review v1",
+  "edition": "2026-12-11 review v2",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -20,11 +20,11 @@
         "category": "时事 · 青少年政策",
         "headline": "澳大利亚社媒年龄限制：半年追踪",
         "headline_en": "Australia’s social media age rules: six months on",
-        "summary": "澳大利亚网安监管机构 12 月 10 日发布追踪调查：限制措施实施半年后，部分受访青少年的态度有所改变，但账号持有和使用模式总体变化不大。调查在实施前后访问了同一批家庭。",
-        "summary_en": "Australia’s online safety regulator reported on 10 December that some attitudes shifted in the first six months of the age restrictions, while account ownership and use remained broadly stable. The survey followed the same families before and after the rules began.",
+        "summary": "澳大利亚网安监管机构 12 月 10 日发布半年追踪：受访的 10 至 15 岁青少年中，持有受限社媒平台账号的比例由 49.3% 降至 42.3%，但他们自报的社媒使用频率未见显著变化。",
+        "summary_en": "In a six-month follow-up released on 10 December, the share of surveyed 10- to 15-year-olds with an account on a restricted social media platform fell from 49.3% to 42.3%. Reported frequency of social media use did not change significantly.",
         "source": {
           "name": "澳大利亚 eSafety",
-          "url": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/six-months-on-snapshot",
+          "url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf?v=1796850294453#page=8",
           "published": "2026-12-10"
         },
         "accent": "gold"
@@ -187,17 +187,17 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-11 review v1"
+      "edition": "2026-12-11 review v2"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-11 review v1"
+      "edition": "2026-12-11 review v2"
     },
     "publication_record": {
-      "recorded_at": "2026-12-10T11:46:04.966Z",
-      "approved_edition": "2026-12-11 review v1",
-      "approved_source_sha256": "2b1740741720923e655a1cff90422651d0661f397e4d25bcc3803e21c4f36939",
-      "approved_source_bytes": 12889
+      "recorded_at": "2026-12-10T11:57:04.873Z",
+      "approved_edition": "2026-12-11 review v2",
+      "approved_source_sha256": "8ac0d19ac8f7620c95f4af82afd7a8a5c33cfc18b1a459d4ed6e1ce1d105421d",
+      "approved_source_bytes": 12859
     }
   }
 }
