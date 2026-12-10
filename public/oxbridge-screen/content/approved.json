@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-08",
-  "edition": "2026-12-08 review v2",
+  "content_date": "2026-12-11",
+  "edition": "2026-12-11 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,90 +12,90 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月8日\n每日简报",
+    "headline": "12月11日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "hk-route6-bypass-20261206",
-        "category": "时事 · 香港交通",
-        "headline": "香港六号干线全线贯通",
-        "headline_en": "Hong Kong’s Route 6 opens in full",
-        "summary": "12 月 6 日，中九龙绕道全线通车，六号干线贯通将军澳、九龙东和九龙西。港府预计，繁忙时段从将军澳到油麻地的车程可由约 65 分钟缩至约 12 分钟。",
-        "summary_en": "The Central Kowloon Bypass fully opened on 6 December, completing Route 6 between Tseung Kwan O, East Kowloon and West Kowloon. The government expects peak-hour trips from Tseung Kwan O to Yau Ma Tei to fall from about 65 to about 12 minutes.",
+        "id": "au-age-20261210",
+        "category": "时事 · 青少年政策",
+        "headline": "澳大利亚社媒年龄限制：半年追踪",
+        "headline_en": "Australia’s social media age rules: six months on",
+        "summary": "澳大利亚网安监管机构 12 月 10 日发布追踪调查：限制措施实施半年后，部分受访青少年的态度有所改变，但账号持有和使用模式总体变化不大。调查在实施前后访问了同一批家庭。",
+        "summary_en": "Australia’s online safety regulator reported on 10 December that some attitudes shifted in the first six months of the age restrictions, while account ownership and use remained broadly stable. The survey followed the same families before and after the rules began.",
         "source": {
-          "name": "香港政府 / Hong Kong Government",
-          "url": "https://www.news.gov.hk/eng/2026/12/20261206/20261206_104729_030.html",
-          "published": "2026-12-06"
+          "name": "澳大利亚 eSafety",
+          "url": "https://www.esafety.gov.au/research/social-media-age-restrictions-evaluation/six-months-on-snapshot",
+          "published": "2026-12-10"
         },
         "accent": "gold"
       },
       {
-        "id": "china-offshore-wind-20261206",
-        "category": "时事 · 能源",
-        "headline": "中国海上风电装机超过 51 吉瓦",
-        "headline_en": "China’s offshore wind capacity tops 51 GW",
-        "summary": "国家能源局 12 月 6 日公布，截至 10 月底，中国海上风电装机达 51.27 吉瓦，占全球一半以上。广东阳江三山岛的送出工程设计用 116 公里直流海缆把电送上岸。",
-        "summary_en": "China’s energy authority reported on 6 December that installed offshore wind capacity reached 51.27 GW by the end of October, more than half the global total. The Sanshandao project in Yangjiang, Guangdong, was designed to send electricity ashore through 116 km of subsea DC cable.",
+        "id": "in-mm-shipping-20261209",
+        "category": "时事 · 区域贸易",
+        "headline": "印度内阁放行印缅沿海航运协议",
+        "headline_en": "Indian cabinet backs coastal shipping deal with Myanmar",
+        "summary": "印度内阁 12 月 9 日同意签署并批准这一协议。协议拟简化两国船舶进港和报关手续、互认相关证件，让货物走海路时少一些手续。",
+        "summary_en": "On 9 December India’s cabinet approved the signing and ratification of the agreement. The countries plan to simplify port and customs procedures and recognise relevant documents, reducing paperwork for cargo shipped between them.",
         "source": {
-          "name": "国家能源局 / NEA",
-          "url": "https://www.nea.gov.cn/20261206/0b10e783d99440a9b8724cafe4be6bbf/c.html",
-          "published": "2026-12-06"
+          "name": "印度新闻信息局 / PIB",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347690&lang=1&reg=3",
+          "published": "2026-12-09"
         },
         "accent": "aqua"
       },
       {
-        "id": "canada-indonesia-cepa-20261201",
-        "category": "时事 · 国际贸易",
-        "headline": "加拿大与印尼的贸易协定生效",
-        "headline_en": "Canada–Indonesia trade agreement takes effect",
-        "summary": "12 月 1 日，加拿大与印尼的贸易协定生效。协定全面实施后，印尼约 86% 的关税税目将降税或免税。这些税目覆盖加拿大目前对印尼约 97% 的出口额。",
-        "summary_en": "The Canada–Indonesia trade agreement took effect on 1 December. Once fully implemented, Indonesia will cut or remove duties on about 86% of its tariff lines. These cover about 97% of current Canadian exports to Indonesia by value.",
+        "id": "hk-library-20261210",
+        "category": "时事 · 公共服务",
+        "headline": "香港新图书馆设全天借还区",
+        "headline_en": "New Hong Kong library offers 24-hour loans and returns",
+        "summary": "香港西湾河公共图书馆将于 12 月 17 日开放，馆藏约 14 万件。馆内设学生自修室，地面层设独立的自助借还区，闭馆后仍可借还图书。",
+        "summary_en": "Sai Wan Ho Public Library opens on 17 December with about 140,000 items and a student study room. A separate self-service area on the ground floor lets readers borrow and return books even after the library closes.",
         "source": {
-          "name": "加拿大政府 / Global Affairs Canada",
-          "url": "https://www.canada.ca/en/global-affairs/news/2026/12/minister-sidhu-announces-entry-into-force-of-canada-indonesia-comprehensive-economic-partnership-agreement-creating-new-opportunities-for-canadian-.html",
-          "published": "2026-12-01"
+          "name": "香港特区政府 / HKSAR Government",
+          "url": "https://www.info.gov.hk/gia/general/202612/10/P2026120900690.htm",
+          "published": "2026-12-10"
         },
         "accent": "coral"
       },
       {
-        "id": "bird-eggshell-mechanics-20261202",
-        "category": "科技 · 生物力学",
-        "headline": "蛋壳能承重，雏鸟为什么啄得开？",
-        "headline_en": "How can an eggshell bear weight yet let a chick out?",
-        "summary": "12 月 2 日发表的实验显示，蛋从外受压时，柔韧的内膜可拉住开裂的硬壳。雏鸟从内侧用喙集中施力，能刺破膜；临近孵化时，壳与膜的连接也会减弱。",
-        "summary_en": "Experiments published on 2 December show that under outside pressure, a flexible inner membrane can hold a cracked shell together. A chick’s beak concentrates force from inside and can pierce the membrane. The shell–membrane bond also weakens before hatching.",
+        "id": "mercury-orbiters-20261209",
+        "category": "科技 · 航天",
+        "headline": "两台探测器在水星轨道分离",
+        "headline_en": "Two spacecraft separate in orbit around Mercury",
+        "summary": "欧洲航天局确认，BepiColombo 的两台探测器已在水星轨道分离，地面收到双方信号。地面先从无线电频率的微小变化看出速度改变，就像救护车驶过时警笛音调会变。",
+        "summary_en": "ESA confirmed that BepiColombo’s two orbiters had separated around Mercury and both had sent signals. A tiny shift in radio frequency first indicated a change in speed, like the change in a passing ambulance siren’s pitch.",
         "source": {
-          "name": "Nature",
-          "url": "https://www.nature.com/articles/s41586-026-11323-8",
-          "published": "2026-12-02"
+          "name": "欧洲航天局 / ESA",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
+          "published": "2026-12-09"
         },
         "accent": "gold"
       },
       {
-        "id": "epfl-distributed-consensus-20261203",
-        "category": "科技 · 计算机",
-        "headline": "多台电脑怎样更快达成一致？",
-        "headline_en": "How can computers agree faster?",
-        "summary": "洛桑联邦理工学院 12 月 3 日报道，团队用 AI 提出让多地服务器协调数据的新方案，再用实验和 Lean 4 核验。在以读取为主、同时有写入的测试中，平均延迟比最快对照低约 33%。",
-        "summary_en": "On 3 December, EPFL reported using AI to propose a way for servers in different places to coordinate data, then checking it through tests and Lean 4. In read-heavy tests with some writes, mean latency was about 33% lower than the fastest baseline.",
+        "id": "nickelate-pressure-20261209",
+        "category": "科技 · 材料物理",
+        "headline": "加压后，超导从多少度开始？",
+        "headline_en": "Under pressure, when does superconductivity begin?",
+        "summary": "《自然》12 月 9 日发表实验：约 90 吉帕下，镍酸盐薄膜在 74.2 K 开始出现超导转变，但到 27.5 K 才测得零电阻。转变开始和达到零电阻是两个不同的读数。",
+        "summary_en": "A 9 December Nature study found that a nickelate membrane began its superconducting transition at 74.2 K under about 90 GPa, but reached zero resistance at 27.5 K. The onset and zero resistance are distinct measurements.",
         "source": {
-          "name": "EPFL",
-          "url": "https://news.epfl.ch/news/with-human-help-ai-solves-an-old-computing-challen/",
-          "published": "2026-12-03"
+          "name": "《自然》 / Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11385-8",
+          "published": "2026-12-09"
         },
         "accent": "aqua"
       },
       {
-        "id": "mit-quantum-cantilever-20261207",
-        "category": "科技 · 物理",
-        "headline": "一面微镜，离量子极限还有多远？",
-        "headline_en": "How close can a tiny mirror get to the quantum limit?",
-        "summary": "研究人员用激光追踪一面装在微悬臂末端、直径约 70 微米的圆镜。根据测量记录，他们把振动噪声的最小方差压到零点涨落基准的约 1.07 倍，接近但尚未低于这一基准。",
-        "summary_en": "Researchers used laser light to track a 70-micrometre mirror mounted on a tiny cantilever. Using the measurement record, they reduced the minimum variance of the oscillator’s motion to about 1.07 times the zero-point level: close to, but still above, that benchmark.",
+        "id": "muscle-robot-20261202",
+        "category": "科技 · 机器人",
+        "headline": "会根据肌肉状态调整的机器人",
+        "headline_en": "A robot that senses how its muscles are doing",
+        "summary": "12 月 2 日发表的研究让方糖大小的机器人靠培养的肌肉行走。柔性导电纤维既能通电让肌肉收缩，也能感知收缩；控制器可根据反馈调整动作，而不是只按固定指令运行。",
+        "summary_en": "A study published on 2 December used lab-grown muscle to move a sugar-cube-sized robot. Flexible conductive fibres both trigger and sense contractions, allowing the controller to adjust movement using feedback rather than fixed commands.",
         "source": {
-          "name": "Nature Physics",
-          "url": "https://doi.org/10.1038/s41567-026-03537-4",
-          "published": "2026-12-07"
+          "name": "西北大学 / Northwestern University",
+          "url": "https://news.northwestern.edu/stories/2026/12/walking-biohybrid-robots-combine-embedded-electronics-with-organic-muscles?fj=1",
+          "published": "2026-12-02"
         },
         "accent": "coral"
       }
@@ -187,17 +187,17 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-08 review v2"
+      "edition": "2026-12-11 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-08 review v2"
+      "edition": "2026-12-11 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-08T04:56:50.135Z",
-      "approved_edition": "2026-12-08 review v2",
-      "approved_source_sha256": "a3440c26cb19d4730b1308f7f8a79d4c8e640848c1ca1effa3a1049aeb1963ff",
-      "approved_source_bytes": 13003
+      "recorded_at": "2026-12-10T11:46:04.966Z",
+      "approved_edition": "2026-12-11 review v1",
+      "approved_source_sha256": "2b1740741720923e655a1cff90422651d0661f397e4d25bcc3803e21c4f36939",
+      "approved_source_bytes": 12889
     }
   }
 }
