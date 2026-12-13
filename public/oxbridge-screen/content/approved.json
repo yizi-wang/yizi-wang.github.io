@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-11",
-  "edition": "2026-12-11 review v2",
+  "content_date": "2026-12-14",
+  "edition": "2026-12-14 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,171 +12,171 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月11日\n每日简报",
+    "headline": "12月14日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "au-age-20261210",
-        "category": "时事 · 青少年政策",
-        "headline": "澳大利亚社媒年龄限制：半年追踪",
-        "headline_en": "Australia’s social media age rules: six months on",
-        "summary": "澳大利亚网安监管机构 12 月 10 日发布半年追踪：受访的 10 至 15 岁青少年中，持有受限社媒平台账号的比例由 49.3% 降至 42.3%，但他们自报的社媒使用频率未见显著变化。",
-        "summary_en": "In a six-month follow-up released on 10 December, the share of surveyed 10- to 15-year-olds with an account on a restricted social media platform fell from 49.3% to 42.3%. Reported frequency of social media use did not change significantly.",
+        "id": "cn-grain-20261211",
+        "category": "时事 · 农业",
+        "headline": "中国粮食增产，主要靠什么？",
+        "headline_en": "What drove China’s higher grain output?",
+        "summary": "国家统计局 12 月 11 日公布，2026 年粮食总产量为 7.2235 亿吨，同比增长 1.0%。播种面积只增了 0.2%，每公顷产量增了 0.9%，增产主要来自同样大小的地种出了更多粮食。",
+        "summary_en": "China’s statistics bureau reported on 11 December that grain output reached 722.35 million tonnes in 2026, up 1.0%. The planted area rose 0.2%, while yield per hectare rose 0.9%. Higher yields accounted for most of the increase.",
         "source": {
-          "name": "澳大利亚 eSafety",
-          "url": "https://www.esafety.gov.au/sites/default/files/2026-12/SMMA-evaluation_Six-Months-on.pdf?v=1796850294453#page=8",
-          "published": "2026-12-10"
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+          "published": "2026-12-11"
         },
         "accent": "gold"
       },
       {
-        "id": "in-mm-shipping-20261209",
-        "category": "时事 · 区域贸易",
-        "headline": "印度内阁放行印缅沿海航运协议",
-        "headline_en": "Indian cabinet backs coastal shipping deal with Myanmar",
-        "summary": "印度内阁 12 月 9 日同意签署并批准这一协议。协议拟简化两国船舶进港和报关手续、互认相关证件，让货物走海路时少一些手续。",
-        "summary_en": "On 9 December India’s cabinet approved the signing and ratification of the agreement. The countries plan to simplify port and customs procedures and recognise relevant documents, reducing paperwork for cargo shipped between them.",
+        "id": "eu-methane-20261210",
+        "category": "时事 · 能源政策",
+        "headline": "欧盟推迟部分进口甲烷规定",
+        "headline_en": "EU delays some methane rules for energy imports",
+        "summary": "欧盟理事会 12 月 10 日最终批准修订，将原油、天然气和煤炭进口的部分甲烷要求推迟两年。规则把排放核查延伸到境外供应链；延期是为了在过渡期兼顾能源供应。",
+        "summary_en": "On 10 December, the EU Council gave final approval to a two-year delay for certain methane requirements on imports of oil, gas and coal. The rules extend emissions checks to overseas suppliers; the delay is intended to protect energy supplies during the transition.",
         "source": {
-          "name": "印度新闻信息局 / PIB",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2347690&lang=1&reg=3",
-          "published": "2026-12-09"
+          "name": "欧盟理事会",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
+          "published": "2026-12-10"
         },
         "accent": "aqua"
       },
       {
-        "id": "hk-library-20261210",
-        "category": "时事 · 公共服务",
-        "headline": "香港新图书馆设全天借还区",
-        "headline_en": "New Hong Kong library offers 24-hour loans and returns",
-        "summary": "香港西湾河公共图书馆将于 12 月 17 日开放，馆藏约 14 万件。馆内设学生自修室，地面层设独立的自助借还区，闭馆后仍可借还图书。",
-        "summary_en": "Sai Wan Ho Public Library opens on 17 December with about 140,000 items and a student study room. A separate self-service area on the ground floor lets readers borrow and return books even after the library closes.",
+        "id": "india-sim-20261212",
+        "category": "时事 · 通信政策",
+        "headline": "印度要求聊天账号绑定 SIM 卡",
+        "headline_en": "India ties messaging accounts to SIM cards",
+        "summary": "印度通信部 12 月 12 日说明，自 2027 年 1 月 1 日起，主要聊天应用新建账号时须绑定 SIM 卡，已有账号原则上先自动核验。措施旨在减少手机号被滥用；电脑网页版仍可通过绑定的手机使用。",
+        "summary_en": "India’s communications ministry said on 12 December that, from 1 January 2027, major messaging apps must bind new accounts to a SIM card and first attempt automatic checks for existing users. The rule aims to curb misuse of phone numbers. Web access still works through a linked phone.",
         "source": {
-          "name": "香港特区政府 / HKSAR Government",
-          "url": "https://www.info.gov.hk/gia/general/202612/10/P2026120900690.htm",
-          "published": "2026-12-10"
+          "name": "印度通信部",
+          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&lang=2&reg=48",
+          "published": "2026-12-12"
         },
         "accent": "coral"
       },
       {
-        "id": "mercury-orbiters-20261209",
-        "category": "科技 · 航天",
-        "headline": "两台探测器在水星轨道分离",
-        "headline_en": "Two spacecraft separate in orbit around Mercury",
-        "summary": "欧洲航天局确认，BepiColombo 的两台探测器已在水星轨道分离，地面收到双方信号。地面先从无线电频率的微小变化看出速度改变，就像救护车驶过时警笛音调会变。",
-        "summary_en": "ESA confirmed that BepiColombo’s two orbiters had separated around Mercury and both had sent signals. A tiny shift in radio frequency first indicated a change in speed, like the change in a passing ambulance siren’s pitch.",
+        "id": "moon-rocks-20261210",
+        "category": "科技 · 月球科学",
+        "headline": "月球表面的石块会留下什么线索？",
+        "headline_en": "What can surface rocks tell us about the Moon?",
+        "summary": "NASA 12 月 10 日介绍，研究人员用月面温度数据估算裸露石块有多少，再用撞击坑数量估计地表年龄。较老的月海平原通常更少见裸露石块，可能是长期撞击把它们逐渐打碎成月壤。",
+        "summary_en": "On 10 December, NASA described how researchers used surface temperatures to estimate rock abundance and crater counts to estimate surface age. Older lunar lava plains tend to have fewer exposed rocks, possibly because repeated impacts have ground them into lunar soil.",
         "source": {
-          "name": "欧洲航天局 / ESA",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/latest-updates-bepicolombo-s-arrival-at-mercury",
-          "published": "2026-12-09"
+          "name": "NASA",
+          "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+          "published": "2026-12-10"
         },
         "accent": "gold"
       },
       {
-        "id": "nickelate-pressure-20261209",
-        "category": "科技 · 材料物理",
-        "headline": "加压后，超导从多少度开始？",
-        "headline_en": "Under pressure, when does superconductivity begin?",
-        "summary": "《自然》12 月 9 日发表实验：约 90 吉帕下，镍酸盐薄膜在 74.2 K 开始出现超导转变，但到 27.5 K 才测得零电阻。转变开始和达到零电阻是两个不同的读数。",
-        "summary_en": "A 9 December Nature study found that a nickelate membrane began its superconducting transition at 74.2 K under about 90 GPa, but reached zero resistance at 27.5 K. The onset and zero resistance are distinct measurements.",
+        "id": "alma-galaxy-20261210",
+        "category": "科技 · 天文学",
+        "headline": "还有气体，星系为什么不再造星？",
+        "headline_en": "Why did a gas-rich galaxy stop making stars?",
+        "summary": "欧洲南方天文台 12 月 10 日公布，ALMA 在一个早期已停止形成恒星的星系周围发现大量气体。大部分气体不在星系内部，且有向外运动的迹象。气体能否留在星系里，可能和气体有多少一样重要。",
+        "summary_en": "On 10 December, ESO reported that ALMA had found a large reservoir of gas around an early galaxy that had stopped forming stars. Most of the gas lies outside the galaxy and shows signs of moving farther out. Where the gas is may matter as much as how much there is.",
         "source": {
-          "name": "《自然》 / Nature",
-          "url": "https://www.nature.com/articles/s41586-026-11385-8",
-          "published": "2026-12-09"
+          "name": "欧洲南方天文台",
+          "url": "https://www.hq.eso.org/public/news/eso2615/",
+          "published": "2026-12-10"
         },
         "accent": "aqua"
       },
       {
-        "id": "muscle-robot-20261202",
-        "category": "科技 · 机器人",
-        "headline": "会根据肌肉状态调整的机器人",
-        "headline_en": "A robot that senses how its muscles are doing",
-        "summary": "12 月 2 日发表的研究让方糖大小的机器人靠培养的肌肉行走。柔性导电纤维既能通电让肌肉收缩，也能感知收缩；控制器可根据反馈调整动作，而不是只按固定指令运行。",
-        "summary_en": "A study published on 2 December used lab-grown muscle to move a sugar-cube-sized robot. Flexible conductive fibres both trigger and sense contractions, allowing the controller to adjust movement using feedback rather than fixed commands.",
+        "id": "amoc-warming-20261209",
+        "category": "科技 · 气候科学",
+        "headline": "大西洋环流变弱，欧洲就会变冷吗？",
+        "headline_en": "Would a weaker Atlantic circulation cool Europe?",
+        "summary": "12 月 9 日《自然》发表的模拟把环流减弱带来的降温与全球变暖分开比较。结果显示，两者叠加后，到本世纪末，欧洲大部分地区不太可能冷到低于工业化前，英国和爱尔兰在部分情景下例外。",
+        "summary_en": "A modelling study published in Nature on 9 December separated the cooling caused by weaker Atlantic circulation from global warming. With both effects included, most of Europe is unlikely to fall below pre-industrial temperatures by century’s end. Britain and Ireland could be exceptions in some scenarios.",
         "source": {
-          "name": "西北大学 / Northwestern University",
-          "url": "https://news.northwestern.edu/stories/2026/12/walking-biohybrid-robots-combine-embedded-electronics-with-organic-muscles?fj=1",
-          "published": "2026-12-02"
+          "name": "《自然》论文",
+          "url": "https://www.nature.com/articles/s41586-026-11361-2",
+          "published": "2026-12-09"
         },
         "accent": "coral"
       }
     ]
   },
   "weekly": {
-    "week": "2026-W50",
-    "previous_week": "2026-W49",
+    "week": "2026-W51",
+    "previous_week": "2026-W50",
     "previous_answers": [
       {
-        "id": "answer-digits-reverse-and-add-2026-w49",
-        "headline": "把一个两位数的十位和个位对调，再与原数相加。例如，23＋32＝55。找出所有使这个和成为完全平方数的两位数。",
-        "headline_en": "Reverse the digits of a two-digit number and add the result to the original, as in 23 + 32 = 55. Find all two-digit numbers for which the sum is a perfect square.",
+        "id": "answer-absolute-quadratic-roots-2026-w50",
+        "headline": "先试 k=0：方程 x²−4|x−1|=k 有几个不同的实根？当 k 取遍所有实数时，分别在哪些情况下有 0、1、2、3 或 4 个实根？说明没有漏掉任何临界值。",
+        "headline_en": "Start with k=0: how many distinct real roots does x²−4|x−1|=k have? As k varies over all real numbers, find exactly when the equation has 0, 1, 2, 3 or 4 roots. Explain why no critical value is missing.",
         "visual": "question",
         "accent": "gold",
         "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "result": "29、38、47、56、65、74、83、92。",
-        "result_en": "29, 38, 47, 56, 65, 74, 83, 92.",
-        "explanation": "和是数位和的 11 倍；不超过 198 的正平方数中，只有 121 是 11 的倍数，所以两位数字之和必须是 11。",
-        "explanation_en": "The sum is 11 times the digit sum. The only positive square up to 198 divisible by 11 is 121, so the digits must add to 11.",
-        "subject": "W49 · 倒过来加",
-        "subject_en": "W49 · Reverse and Add"
+        "result": "临界高度是 −8、0、1。",
+        "result_en": "The critical heights are −8, 0 and 1.",
+        "explanation": "依次检查四段区间和三个临界点，根数从左到右为 0、1、2、3、4、3、2。两个抛物线分支在 x=1 相接，接点只数一次。",
+        "explanation_en": "Reading from left to right across the intervals and boundary values gives 0, 1, 2, 3, 4, 3, 2 roots. Count the joining point at x=1 only once.",
+        "subject": "W50 · 实根分类",
+        "subject_en": "W50 · Real roots"
       },
       {
-        "id": "answer-strategy-monitor-desks-2026-w49",
-        "headline": "5 张课桌排成一列。选一些课桌设值日岗，每个岗照看本桌及紧邻的桌子。要让每张桌都被照看，共有多少种选法？",
-        "headline_en": "Five desks stand in a row. A monitor at a chosen desk covers that desk and its immediate neighbours. How many choices of desks cover all five?",
+        "id": "answer-loaded-three-sided-die-2026-w50",
+        "headline": "一枚特制骰只会掷出 1、2、3。你可以调整三个点数的概率，但两次独立掷骰用同一套概率。能让和 2 至 6 等可能吗？如果不能，怎样让其中最小的概率尽可能大？",
+        "headline_en": "A custom die only rolls 1, 2 or 3. You may choose their probabilities, but the two independent rolls use the same probabilities. Can the sums 2 to 6 be equally likely? If not, how large can you make the smallest of the five probabilities?",
         "visual": "question",
         "accent": "aqua",
         "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "result": "17 种。",
-        "result_en": "17 choices.",
-        "explanation": "按设岗数量分类。设 2 个岗有 3 种：第 1、4 桌，第 2、4 桌，第 2、5 桌。设 3 个岗有 8 种，设 4 个有 5 种，全选有 1 种。只设一个不够。",
-        "explanation_en": "Count by number of monitors. The three valid pairs are (1,4), (2,4) and (2,5). Eight triples work, as do all five four-desk choices and the one five-desk choice. One monitor is not enough.",
-        "subject": "W49 · 一排课桌怎么照看？",
-        "subject_en": "W49 · Cover a row of desks"
+        "result": "五个和无法等可能。最佳保底概率为 4/25，把点数 1、2、3 的概率设为 2/5、1/5、2/5 即可。",
+        "result_en": "Equal probabilities for the five sums are impossible. The best minimum is 4/25, attained with probabilities 2/5, 1/5 and 2/5.",
+        "explanation": "两个极端的和与它们相邻的和限制了这个上界。",
+        "explanation_en": "The extreme sums and their neighbours provide the upper bound.",
+        "subject": "W50 · 三面骰",
+        "subject_en": "W50 · Three-sided die"
       },
       {
-        "id": "answer-reasoning-monotone-heights-2026-w49",
-        "headline": "10 人排成一列，身高各不相同。从左到右挑出 4 人（不必相邻），能否保证他们的身高依次上升或依次下降？如果只有 9 人呢？",
-        "headline_en": "Ten people of different heights stand in a line. Can you always pick four, in their original order but not necessarily consecutive, whose heights strictly increase or strictly decrease? What if there are only nine?",
+        "id": "answer-circle-centre-triangles-2026-w50",
+        "headline": "圆周上放 7 个不同的点，任意两点都不是直径的两端。每次取三点连成三角形。圆心严格在内部的三角形最多有多少个？给出摆法，并证明不能更多。能推广到 2n+1 个点吗？",
+        "headline_en": "Place seven distinct points on a circle, with no two diametrically opposite. Form a triangle from each triple. What is the largest number of triangles that can contain the centre strictly inside? Give a configuration and prove optimality. Can you extend it to 2n+1 points?",
         "visual": "question",
         "accent": "coral",
         "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "result": "10 人一定有；9 人不一定。",
-        "result_en": "Ten guarantees it; nine does not.",
-        "explanation": "记录以每人结尾的最长递增、递减长度。没有长度 4 时，只有 9 种标签；任两人的标签却必不同。9 人反例：3、2、1、6、5、4、9、8、7。",
-        "explanation_en": "Label each person by the longest increasing and decreasing lengths ending there. Without a length 4 there are only nine labels, but no pair of people can share one. For nine, try 3, 2, 1, 6, 5, 4, 9, 8, 7.",
-        "subject": "W49 · 身高队列",
-        "subject_en": "W49 · Heights in a line"
+        "result": "七个点最多能组成 14 个围住圆心的三角形，正七边形达到。",
+        "result_en": "The maximum is 14 for seven points, attained by a regular heptagon.",
+        "explanation": "数反面：每个没围住圆心的三角形都有唯一一段超过半圈的相邻顶点圆弧，借此可数出至少有 21 个这样的三角形。推广到 2n＋1 个点，最大值为 (2n＋1)n(n＋1)/6。",
+        "explanation_en": "Count the triangles that miss the centre by their unique gap of more than half a turn; there are at least 21. For 2n+1 points, the maximum is (2n+1)n(n+1)/6.",
+        "subject": "W50 · 围住圆心",
+        "subject_en": "W50 · Triangles around the centre"
       }
     ],
     "challenges": [
       {
-        "id": "absolute-quadratic-roots-2026-w50",
-        "subject": "入门 · 一条曲线，几处交点？",
-        "subject_en": "Starter · How many intersections?",
-        "headline": "先试 k=0：方程 x²−4|x−1|=k 有几个不同的实根？当 k 取遍所有实数时，分别在哪些情况下有 0、1、2、3 或 4 个实根？说明没有漏掉任何临界值。",
-        "headline_en": "Start with k=0: how many distinct real roots does x²−4|x−1|=k have? As k varies over all real numbers, find exactly when the equation has 0, 1, 2, 3 or 4 roots. Explain why no critical value is missing.",
+        "id": "consecutive-positive-odds-2026-w51",
+        "subject": "入门 · 哪些数能用连续奇数凑出来？",
+        "subject_en": "Starter · Sums of consecutive odd numbers",
+        "headline": "21 可以写成 5＋7＋9；22 可以吗？找出所有能写成至少两个连续正奇数之和的正整数，并证明没有漏掉。",
+        "headline_en": "Since 21 = 5 + 7 + 9, can you write 22 in the same way? Classify the positive integers that are sums of at least two consecutive positive odd numbers, and prove your classification.",
         "accent": "gold",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
         "visual": "question"
       },
       {
-        "id": "loaded-three-sided-die-2026-w50",
-        "subject": "挑战 · 怎样让最稀有的和更常见？",
-        "subject_en": "Challenge · Make the rarest sum less rare",
-        "headline": "一枚特制骰只会掷出 1、2、3。你可以调整三个点数的概率，但两次独立掷骰用同一套概率。能让和 2 至 6 等可能吗？如果不能，怎样让其中最小的概率尽可能大？",
-        "headline_en": "A custom die only rolls 1, 2 or 3. You may choose their probabilities, but the two independent rolls use the same probabilities. Can the sums 2 to 6 be equally likely? If not, how large can you make the smallest of the five probabilities?",
+        "id": "battery-test-order-2026-w51",
+        "subject": "挑战 · 先试哪节电池？",
+        "subject_en": "Challenge · Which battery should you test first?",
+        "headline": "三节电池可独立测试。A、B、C 的测试时间分别为 4、1、5 秒，能用的概率分别为 50%、25%、80%，彼此独立。找到第一节能用的就停，否则测完三节。怎样排顺序能让平均测试时间最短？能给任意多节电池找一个通用规则吗？",
+        "headline_en": "Batteries A, B and C take 4, 1 and 5 seconds to test, and work with independent probabilities of 50%, 25% and 80%, respectively. Stop at the first working battery or after all three tests. Which order minimises the expected time? Find a rule for any number of batteries.",
         "accent": "aqua",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
         "visual": "question"
       },
       {
-        "id": "circle-centre-triangles-2026-w50",
-        "subject": "拓展 · 多少个三角形能围住圆心？",
-        "subject_en": "Stretch · How many triangles enclose the centre?",
-        "headline": "圆周上放 7 个不同的点，任意两点都不是直径的两端。每次取三点连成三角形。圆心严格在内部的三角形最多有多少个？给出摆法，并证明不能更多。能推广到 2n+1 个点吗？",
-        "headline_en": "Place seven distinct points on a circle, with no two diametrically opposite. Form a triangle from each triple. What is the largest number of triangles that can contain the centre strictly inside? Give a configuration and prove optimality. Can you extend it to 2n+1 points?",
+        "id": "pairwise-averaging-2026-w51",
+        "subject": "拓展 · 一次平均两个，最后能全相等吗？",
+        "subject_en": "Stretch · Can pairwise averaging make every card equal?",
+        "headline": "三张卡上写着 0、0、3。每次任选两张，把两张的数都改成它们的平均数。能在有限步内让三张相等吗？如果有 n 张卡，哪些 n 能保证任意一组整数都可以这样变得全相等？",
+        "headline_en": "Three cards show 0, 0 and 3. In one move, replace the numbers on any two cards with their average. Can you make all three equal in finitely many moves? For which values of n does this work for every starting list of n integers?",
         "accent": "coral",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
@@ -187,17 +187,17 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-11 review v2"
+      "edition": "2026-12-14 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-11 review v2"
+      "edition": "2026-12-14 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-10T11:57:04.873Z",
-      "approved_edition": "2026-12-11 review v2",
-      "approved_source_sha256": "8ac0d19ac8f7620c95f4af82afd7a8a5c33cfc18b1a459d4ed6e1ce1d105421d",
-      "approved_source_bytes": 12859
+      "recorded_at": "2026-12-13T23:34:45.000Z",
+      "approved_edition": "2026-12-14 review v1",
+      "approved_source_sha256": "e6d61856bdc5c3aaacdfeea4d01e53553097732627e6aa40d5c2b8d8cc9f4019",
+      "approved_source_bytes": 13582
     }
   }
 }
