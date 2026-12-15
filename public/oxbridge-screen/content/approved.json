@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-14",
-  "edition": "2026-12-14 review v1",
+  "content_date": "2026-12-16",
+  "edition": "2026-12-16 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,90 +12,90 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月14日\n每日简报",
+    "headline": "12月16日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "cn-grain-20261211",
-        "category": "时事 · 农业",
-        "headline": "中国粮食增产，主要靠什么？",
-        "headline_en": "What drove China’s higher grain output?",
-        "summary": "国家统计局 12 月 11 日公布，2026 年粮食总产量为 7.2235 亿吨，同比增长 1.0%。播种面积只增了 0.2%，每公顷产量增了 0.9%，增产主要来自同样大小的地种出了更多粮食。",
-        "summary_en": "China’s statistics bureau reported on 11 December that grain output reached 722.35 million tonnes in 2026, up 1.0%. The planted area rose 0.2%, while yield per hectare rose 0.9%. Higher yields accounted for most of the increase.",
+        "id": "macau-payment-connect-20261214",
+        "category": "时事 · 跨境生活",
+        "headline": "内地与澳门可以实时跨境转账",
+        "headline_en": "Mainland China and Macao link instant payment systems",
+        "summary": "12 月 14 日，内地与澳门开通跨境支付通。参与银行把两地的快速支付系统接在一起，支持人民币和澳门元双向即时转账。两地居民可以更快收到生活费等跨境汇款。",
+        "summary_en": "On 14 December, mainland China and Macao connected their fast payment systems. Participating banks support instant transfers in both directions in renminbi and Macao patacas, so payments such as living allowances can arrive faster.",
         "source": {
-          "name": "国家统计局",
-          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
+          "name": "澳门特区政府",
+          "url": "https://www.gov.mo/zh-hans/news/957159/?noredirect=zh_hans",
           "published": "2026-12-11"
         },
         "accent": "gold"
       },
       {
-        "id": "eu-methane-20261210",
-        "category": "时事 · 能源政策",
-        "headline": "欧盟推迟部分进口甲烷规定",
-        "headline_en": "EU delays some methane rules for energy imports",
-        "summary": "欧盟理事会 12 月 10 日最终批准修订，将原油、天然气和煤炭进口的部分甲烷要求推迟两年。规则把排放核查延伸到境外供应链；延期是为了在过渡期兼顾能源供应。",
-        "summary_en": "On 10 December, the EU Council gave final approval to a two-year delay for certain methane requirements on imports of oil, gas and coal. The rules extend emissions checks to overseas suppliers; the delay is intended to protect energy supplies during the transition.",
+        "id": "japan-food-tax-20261214",
+        "category": "时事 · 国际经济",
+        "headline": "日本将下调食品消费税",
+        "headline_en": "Japan to cut its consumption tax on food",
+        "summary": "日本国会 12 月 14 日通过法案，从 2027 年 4 月起两年内，把适用的食品和非酒精饮料消费税率由 8% 降至 1%。同一件税前价 1000 日元的食品，若税前价不变，含税价将由 1080 日元降至 1010 日元。",
+        "summary_en": "On 14 December, Japan’s parliament passed a bill cutting the consumption tax on eligible food and non-alcoholic drinks from 8% to 1% for two years from April 2027. If an item’s pre-tax price stays at ¥1,000, its tax-inclusive price falls from ¥1,080 to ¥1,010.",
         "source": {
-          "name": "欧盟理事会",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/10/methane-regulation-council-greenlights-updated-import-rules-to-safeguard-security-of-supply/",
-          "published": "2026-12-10"
+          "name": "共同核对：日本电视台与日本财务省",
+          "url": "https://www.ntv.co.jp/englishnews/articles/2021xr0im84exfdp9xba.html",
+          "published": "2026-12-14"
         },
         "accent": "aqua"
       },
       {
-        "id": "india-sim-20261212",
-        "category": "时事 · 通信政策",
-        "headline": "印度要求聊天账号绑定 SIM 卡",
-        "headline_en": "India ties messaging accounts to SIM cards",
-        "summary": "印度通信部 12 月 12 日说明，自 2027 年 1 月 1 日起，主要聊天应用新建账号时须绑定 SIM 卡，已有账号原则上先自动核验。措施旨在减少手机号被滥用；电脑网页版仍可通过绑定的手机使用。",
-        "summary_en": "India’s communications ministry said on 12 December that, from 1 January 2027, major messaging apps must bind new accounts to a SIM card and first attempt automatic checks for existing users. The rule aims to curb misuse of phone numbers. Web access still works through a linked phone.",
+        "id": "china-industry-20261215",
+        "category": "时事 · 经济数据",
+        "headline": "中国 11 月工业增加值同比增长 4.6%",
+        "headline_en": "China’s industrial value added rises 4.6% year on year",
+        "summary": "国家统计局 12 月 15 日公布，11 月规模以上工业增加值扣除价格因素后同比增长 4.6%，其中装备制造业增长 10.2%。整体增速综合了不同规模和增速的行业，不是把各行业的百分比简单平均。",
+        "summary_en": "China’s National Bureau of Statistics reported on 15 December that real value added at industrial enterprises above the designated size rose 4.6% year on year in November. Equipment manufacturing rose 10.2%. The overall rate reflects industries of different sizes, not a simple average of their growth rates.",
         "source": {
-          "name": "印度通信部",
-          "url": "https://www.pib.gov.in/PressReleasePage.aspx?PRID=2348812&lang=2&reg=48",
-          "published": "2026-12-12"
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966094.html",
+          "published": "2026-12-15"
         },
         "accent": "coral"
       },
       {
-        "id": "moon-rocks-20261210",
-        "category": "科技 · 月球科学",
-        "headline": "月球表面的石块会留下什么线索？",
-        "headline_en": "What can surface rocks tell us about the Moon?",
-        "summary": "NASA 12 月 10 日介绍，研究人员用月面温度数据估算裸露石块有多少，再用撞击坑数量估计地表年龄。较老的月海平原通常更少见裸露石块，可能是长期撞击把它们逐渐打碎成月壤。",
-        "summary_en": "On 10 December, NASA described how researchers used surface temperatures to estimate rock abundance and crater counts to estimate surface age. Older lunar lava plains tend to have fewer exposed rocks, possibly because repeated impacts have ground them into lunar soil.",
+        "id": "bepicolombo-dual-orbiters-20261210",
+        "category": "科技 · 航天",
+        "headline": "两艘探测器分头观察水星",
+        "headline_en": "Two orbiters give Mercury a second vantage point",
+        "summary": "欧洲航天局 12 月 10 日确认，欧日合作的 BepiColombo 两艘探测器已在水星轨道成功分离。双探测器可从不同位置同时测量，帮助科学家区分磁环境的变化是随时间发生，还是因观测位置不同而出现。",
+        "summary_en": "On 10 December, ESA confirmed that the European–Japanese BepiColombo mission had separated its two orbiters at Mercury. Simultaneous measurements from different positions can help distinguish changes in the magnetic environment over time from differences between locations.",
         "source": {
-          "name": "NASA",
-          "url": "https://science.nasa.gov/blogs/science-news/2026/12/10/moon-rock-patterns-reveal-hidden-history/",
+          "name": "欧洲航天局",
+          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
           "published": "2026-12-10"
         },
         "accent": "gold"
       },
       {
-        "id": "alma-galaxy-20261210",
-        "category": "科技 · 天文学",
-        "headline": "还有气体，星系为什么不再造星？",
-        "headline_en": "Why did a gas-rich galaxy stop making stars?",
-        "summary": "欧洲南方天文台 12 月 10 日公布，ALMA 在一个早期已停止形成恒星的星系周围发现大量气体。大部分气体不在星系内部，且有向外运动的迹象。气体能否留在星系里，可能和气体有多少一样重要。",
-        "summary_en": "On 10 December, ESO reported that ALMA had found a large reservoir of gas around an early galaxy that had stopped forming stars. Most of the gas lies outside the galaxy and shows signs of moving farther out. Where the gas is may matter as much as how much there is.",
+        "id": "polyethylene-electrodes-20261214",
+        "category": "科技 · 材料",
+        "headline": "常见塑料能帮电池电极成形",
+        "headline_en": "A common plastic helps hold battery electrodes together",
+        "summary": "《National Science Review》12 月 14 日刊出研究：辊压让聚乙烯形成细丝，把电极颗粒像网一样连在一起。这为锂离子电池电极提供了一种无需溶剂的成形方法。",
+        "summary_en": "A study published in National Science Review on 14 December found that rolling polyethylene draws it into fine fibres that hold electrode particles together like a net. This offers a way to form lithium-ion battery electrodes without solvents.",
         "source": {
-          "name": "欧洲南方天文台",
-          "url": "https://www.hq.eso.org/public/news/eso2615/",
-          "published": "2026-12-10"
+          "name": "National Science Review",
+          "url": "https://doi.org/10.1093/nsr/nwag754",
+          "published": "2026-12-14"
         },
         "accent": "aqua"
       },
       {
-        "id": "amoc-warming-20261209",
-        "category": "科技 · 气候科学",
-        "headline": "大西洋环流变弱，欧洲就会变冷吗？",
-        "headline_en": "Would a weaker Atlantic circulation cool Europe?",
-        "summary": "12 月 9 日《自然》发表的模拟把环流减弱带来的降温与全球变暖分开比较。结果显示，两者叠加后，到本世纪末，欧洲大部分地区不太可能冷到低于工业化前，英国和爱尔兰在部分情景下例外。",
-        "summary_en": "A modelling study published in Nature on 9 December separated the cooling caused by weaker Atlantic circulation from global warming. With both effects included, most of Europe is unlikely to fall below pre-industrial temperatures by century’s end. Britain and Ireland could be exceptions in some scenarios.",
+        "id": "boron-nitride-chip-20261208",
+        "category": "科技 · 芯片",
+        "headline": "在室温下给芯片做绝缘薄膜",
+        "headline_en": "Making a chip insulating film at room temperature",
+        "summary": "12 月 8 日发表的研究显示，团队可在约 25°C 下，在硅片的氧化层表面制成氮化硼薄膜。芯片里的金属线越靠近，越容易像小电容一样相互干扰；低介电常数的绝缘膜有望减弱这种耦合。",
+        "summary_en": "A study published on 8 December demonstrated a boron nitride film grown on the oxide surface of a silicon wafer at about 25°C. Closely spaced metal lines can couple like tiny capacitors. A low-permittivity insulating film could reduce that coupling.",
         "source": {
-          "name": "《自然》论文",
-          "url": "https://www.nature.com/articles/s41586-026-11361-2",
-          "published": "2026-12-09"
+          "name": "Nature Communications",
+          "url": "https://www.nature.com/articles/s41467-026-80097-4_reference.pdf#page=1",
+          "published": "2026-12-08"
         },
         "accent": "coral"
       }
@@ -187,17 +187,17 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-14 review v1"
+      "edition": "2026-12-16 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-14 review v1"
+      "edition": "2026-12-16 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-13T23:34:45.000Z",
-      "approved_edition": "2026-12-14 review v1",
-      "approved_source_sha256": "e6d61856bdc5c3aaacdfeea4d01e53553097732627e6aa40d5c2b8d8cc9f4019",
-      "approved_source_bytes": 13582
+      "recorded_at": "2026-12-15T15:05:31.000Z",
+      "approved_edition": "2026-12-16 review v1",
+      "approved_source_sha256": "e8a3ff289c8fefbd964481bf20e7d64ded101a121ec2b7bb7ab40d5caae53924",
+      "approved_source_bytes": 13354
     }
   }
 }
