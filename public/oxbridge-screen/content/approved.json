@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-16",
-  "edition": "2026-12-16 review v1",
+  "content_date": "2026-12-18",
+  "edition": "2026-12-18 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,90 +12,90 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月16日\n每日简报",
+    "headline": "12月18日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "macau-payment-connect-20261214",
-        "category": "时事 · 跨境生活",
-        "headline": "内地与澳门可以实时跨境转账",
-        "headline_en": "Mainland China and Macao link instant payment systems",
-        "summary": "12 月 14 日，内地与澳门开通跨境支付通。参与银行把两地的快速支付系统接在一起，支持人民币和澳门元双向即时转账。两地居民可以更快收到生活费等跨境汇款。",
-        "summary_en": "On 14 December, mainland China and Macao connected their fast payment systems. Participating banks support instant transfers in both directions in renminbi and Macao patacas, so payments such as living allowances can arrive faster.",
+        "id": "china-grain-20261211",
+        "category": "时事 · 农业",
+        "headline": "中国粮食增产，单产提高是主因",
+        "headline_en": "China’s grain harvest grows mainly through higher yields",
+        "summary": "国家统计局 12 月 11 日公布，2026 年全国粮食总产量约 7.22 亿吨，同比增长 1.0%。播种面积增 0.2%，单位面积产量增 0.9%；增产主要来自同样大小的土地收得更多。",
+        "summary_en": "On 11 December, China’s statistics bureau reported a 2026 grain harvest of about 722 million tonnes, up 1.0%. Sown area increased by 0.2%, while yield per hectare rose by 0.9%; higher yields drove most of the gain.",
         "source": {
-          "name": "澳门特区政府",
-          "url": "https://www.gov.mo/zh-hans/news/957159/?noredirect=zh_hans",
+          "name": "国家统计局",
+          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
           "published": "2026-12-11"
         },
         "accent": "gold"
       },
       {
-        "id": "japan-food-tax-20261214",
-        "category": "时事 · 国际经济",
-        "headline": "日本将下调食品消费税",
-        "headline_en": "Japan to cut its consumption tax on food",
-        "summary": "日本国会 12 月 14 日通过法案，从 2027 年 4 月起两年内，把适用的食品和非酒精饮料消费税率由 8% 降至 1%。同一件税前价 1000 日元的食品，若税前价不变，含税价将由 1080 日元降至 1010 日元。",
-        "summary_en": "On 14 December, Japan’s parliament passed a bill cutting the consumption tax on eligible food and non-alcoholic drinks from 8% to 1% for two years from April 2027. If an item’s pre-tax price stays at ¥1,000, its tax-inclusive price falls from ¥1,080 to ¥1,010.",
+        "id": "uk-cpi-20261216",
+        "category": "时事 · 物价",
+        "headline": "英国 11 月物价环比下降，同比仍涨",
+        "headline_en": "UK prices fall month on month but stay higher than a year ago",
+        "summary": "英国国家统计局 12 月 16 日公布，11 月消费价格指数比 10 月低 0.3%，但比去年同月高 3.6%。环比与同比用的参照点不同，两个方向可以同时成立。",
+        "summary_en": "The UK’s Office for National Statistics reported on 16 December that consumer prices fell 0.3% from October but were 3.6% higher than a year earlier. These measures can move in opposite directions because they use different baselines.",
         "source": {
-          "name": "共同核对：日本电视台与日本财务省",
-          "url": "https://www.ntv.co.jp/englishnews/articles/2021xr0im84exfdp9xba.html",
-          "published": "2026-12-14"
+          "name": "英国国家统计局",
+          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+          "published": "2026-12-16"
         },
         "accent": "aqua"
       },
       {
-        "id": "china-industry-20261215",
-        "category": "时事 · 经济数据",
-        "headline": "中国 11 月工业增加值同比增长 4.6%",
-        "headline_en": "China’s industrial value added rises 4.6% year on year",
-        "summary": "国家统计局 12 月 15 日公布，11 月规模以上工业增加值扣除价格因素后同比增长 4.6%，其中装备制造业增长 10.2%。整体增速综合了不同规模和增速的行业，不是把各行业的百分比简单平均。",
-        "summary_en": "China’s National Bureau of Statistics reported on 15 December that real value added at industrial enterprises above the designated size rose 4.6% year on year in November. Equipment manufacturing rose 10.2%. The overall rate reflects industries of different sizes, not a simple average of their growth rates.",
+        "id": "eu-business-wallets-20261211",
+        "category": "时事 · 公共服务",
+        "headline": "欧盟拟用数字凭证简化企业办事",
+        "headline_en": "EU reaches provisional deal on digital business credentials",
+        "summary": "欧盟理事会与欧洲议会 12 月 11 日就企业数字钱包达成临时协议。企业可用它出示已验证的执照或证明，并选择只分享办事所需的信息，减少跨境重复提交材料。",
+        "summary_en": "On 11 December, the EU Council and European Parliament reached a provisional agreement on digital business wallets. Companies could present verified credentials and share only the details needed, reducing repeated paperwork across borders.",
         "source": {
-          "name": "国家统计局",
-          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966094.html",
-          "published": "2026-12-15"
+          "name": "欧盟理事会",
+          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
+          "published": "2026-12-11"
         },
         "accent": "coral"
       },
       {
-        "id": "bepicolombo-dual-orbiters-20261210",
-        "category": "科技 · 航天",
-        "headline": "两艘探测器分头观察水星",
-        "headline_en": "Two orbiters give Mercury a second vantage point",
-        "summary": "欧洲航天局 12 月 10 日确认，欧日合作的 BepiColombo 两艘探测器已在水星轨道成功分离。双探测器可从不同位置同时测量，帮助科学家区分磁环境的变化是随时间发生，还是因观测位置不同而出现。",
-        "summary_en": "On 10 December, ESA confirmed that the European–Japanese BepiColombo mission had separated its two orbiters at Mercury. Simultaneous measurements from different positions can help distinguish changes in the magnetic environment over time from differences between locations.",
+        "id": "la-sc-h-superconductivity-20261216",
+        "category": "科技 · 材料",
+        "headline": "极高压力下，材料在约 −6°C 开始超导转变",
+        "headline_en": "Under extreme pressure, a material begins its superconducting transition near −6°C",
+        "summary": "12 月 16 日发表的实验发现，镧、钪和氢组成的材料在约 250 万倍大气压下，电阻在约 −6°C 开始急降；部分样品降到约 −30°C 时，电阻已低于仪器检测限。",
+        "summary_en": "A study published on 16 December found that a lanthanum–scandium–hydrogen compound’s resistance began to drop sharply near −6°C at about 2.5 million atmospheres. In some samples, resistance fell below the instrument’s detection limit at about −30°C.",
         "source": {
-          "name": "欧洲航天局",
-          "url": "https://www.esa.int/articles/about-us/directorates/science/bepicolombo/arrival-bepicolombo-becomes-first-two-spacecraft-mission-at-mercury",
-          "published": "2026-12-10"
+          "name": "马克斯·普朗克研究所",
+          "url": "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor",
+          "published": "2026-12-16"
         },
         "accent": "gold"
       },
       {
-        "id": "polyethylene-electrodes-20261214",
-        "category": "科技 · 材料",
-        "headline": "常见塑料能帮电池电极成形",
-        "headline_en": "A common plastic helps hold battery electrodes together",
-        "summary": "《National Science Review》12 月 14 日刊出研究：辊压让聚乙烯形成细丝，把电极颗粒像网一样连在一起。这为锂离子电池电极提供了一种无需溶剂的成形方法。",
-        "summary_en": "A study published in National Science Review on 14 December found that rolling polyethylene draws it into fine fibres that hold electrode particles together like a net. This offers a way to form lithium-ion battery electrodes without solvents.",
+        "id": "atlantic-ocean-tracer-20261216",
+        "category": "科技 · 海洋",
+        "headline": "示踪剂找出大西洋深水的上升捷径",
+        "headline_en": "A tracer reveals a shortcut for deep Atlantic water",
+        "summary": "《自然》12 月 16 日发表研究。研究者用 22 年的化学示踪记录发现，一部分深水沿大西洋中脊的断裂带上升约 2,000 米。这为理解海水怎样在深层与较浅水层之间输送热量和碳提供了新线索。",
+        "summary_en": "A Nature study published on 16 December used 22 years of chemical tracer records to show that some deep water rose about 2,000 metres through a fracture zone in the Mid-Atlantic Ridge. The route helps explain how ocean circulation moves heat and carbon between depths.",
         "source": {
-          "name": "National Science Review",
-          "url": "https://doi.org/10.1093/nsr/nwag754",
-          "published": "2026-12-14"
+          "name": "Nature",
+          "url": "https://www.nature.com/articles/s41586-026-11426-2",
+          "published": "2026-12-16"
         },
         "accent": "aqua"
       },
       {
-        "id": "boron-nitride-chip-20261208",
-        "category": "科技 · 芯片",
-        "headline": "在室温下给芯片做绝缘薄膜",
-        "headline_en": "Making a chip insulating film at room temperature",
-        "summary": "12 月 8 日发表的研究显示，团队可在约 25°C 下，在硅片的氧化层表面制成氮化硼薄膜。芯片里的金属线越靠近，越容易像小电容一样相互干扰；低介电常数的绝缘膜有望减弱这种耦合。",
-        "summary_en": "A study published on 8 December demonstrated a boron nitride film grown on the oxide surface of a silicon wafer at about 25°C. Closely spaced metal lines can couple like tiny capacitors. A low-permittivity insulating film could reduce that coupling.",
+        "id": "cohesin-ctcf-20261216",
+        "category": "科技 · 细胞生物学",
+        "headline": "细胞如何让套住 DNA 的蛋白环不松开？",
+        "headline_en": "How do cells keep protein rings attached to DNA?",
+        "summary": "12 月 16 日发表的研究发现，蛋白 CTCF 会占住一个结合位点，妨碍负责释放黏连蛋白的 WAPL 结合。这个分子层面的竞争，解释了细胞如何让某些黏连蛋白环继续留在 DNA 上。",
+        "summary_en": "Research published on 16 December showed that the protein CTCF occupies a binding site and blocks the release factor WAPL from using it. This molecular competition helps explain how cells keep some cohesin rings attached to DNA.",
         "source": {
-          "name": "Nature Communications",
-          "url": "https://www.nature.com/articles/s41467-026-80097-4_reference.pdf#page=1",
-          "published": "2026-12-08"
+          "name": "荷兰癌症研究所",
+          "url": "https://www.nki.nl/news-events/news/how-mighty-molecular-machines-keep-our-dna-in-shape/",
+          "published": "2026-12-16"
         },
         "accent": "coral"
       }
@@ -104,50 +104,7 @@
   "weekly": {
     "week": "2026-W51",
     "previous_week": "2026-W50",
-    "previous_answers": [
-      {
-        "id": "answer-absolute-quadratic-roots-2026-w50",
-        "headline": "先试 k=0：方程 x²−4|x−1|=k 有几个不同的实根？当 k 取遍所有实数时，分别在哪些情况下有 0、1、2、3 或 4 个实根？说明没有漏掉任何临界值。",
-        "headline_en": "Start with k=0: how many distinct real roots does x²−4|x−1|=k have? As k varies over all real numbers, find exactly when the equation has 0, 1, 2, 3 or 4 roots. Explain why no critical value is missing.",
-        "visual": "question",
-        "accent": "gold",
-        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "result": "临界高度是 −8、0、1。",
-        "result_en": "The critical heights are −8, 0 and 1.",
-        "explanation": "依次检查四段区间和三个临界点，根数从左到右为 0、1、2、3、4、3、2。两个抛物线分支在 x=1 相接，接点只数一次。",
-        "explanation_en": "Reading from left to right across the intervals and boundary values gives 0, 1, 2, 3, 4, 3, 2 roots. Count the joining point at x=1 only once.",
-        "subject": "W50 · 实根分类",
-        "subject_en": "W50 · Real roots"
-      },
-      {
-        "id": "answer-loaded-three-sided-die-2026-w50",
-        "headline": "一枚特制骰只会掷出 1、2、3。你可以调整三个点数的概率，但两次独立掷骰用同一套概率。能让和 2 至 6 等可能吗？如果不能，怎样让其中最小的概率尽可能大？",
-        "headline_en": "A custom die only rolls 1, 2 or 3. You may choose their probabilities, but the two independent rolls use the same probabilities. Can the sums 2 to 6 be equally likely? If not, how large can you make the smallest of the five probabilities?",
-        "visual": "question",
-        "accent": "aqua",
-        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "result": "五个和无法等可能。最佳保底概率为 4/25，把点数 1、2、3 的概率设为 2/5、1/5、2/5 即可。",
-        "result_en": "Equal probabilities for the five sums are impossible. The best minimum is 4/25, attained with probabilities 2/5, 1/5 and 2/5.",
-        "explanation": "两个极端的和与它们相邻的和限制了这个上界。",
-        "explanation_en": "The extreme sums and their neighbours provide the upper bound.",
-        "subject": "W50 · 三面骰",
-        "subject_en": "W50 · Three-sided die"
-      },
-      {
-        "id": "answer-circle-centre-triangles-2026-w50",
-        "headline": "圆周上放 7 个不同的点，任意两点都不是直径的两端。每次取三点连成三角形。圆心严格在内部的三角形最多有多少个？给出摆法，并证明不能更多。能推广到 2n+1 个点吗？",
-        "headline_en": "Place seven distinct points on a circle, with no two diametrically opposite. Form a triangle from each triple. What is the largest number of triangles that can contain the centre strictly inside? Give a configuration and prove optimality. Can you extend it to 2n+1 points?",
-        "visual": "question",
-        "accent": "coral",
-        "eyebrow": "上期思考题参考解答 / PREVIOUS ANSWER",
-        "result": "七个点最多能组成 14 个围住圆心的三角形，正七边形达到。",
-        "result_en": "The maximum is 14 for seven points, attained by a regular heptagon.",
-        "explanation": "数反面：每个没围住圆心的三角形都有唯一一段超过半圈的相邻顶点圆弧，借此可数出至少有 21 个这样的三角形。推广到 2n＋1 个点，最大值为 (2n＋1)n(n＋1)/6。",
-        "explanation_en": "Count the triangles that miss the centre by their unique gap of more than half a turn; there are at least 21. For 2n+1 points, the maximum is (2n+1)n(n+1)/6.",
-        "subject": "W50 · 围住圆心",
-        "subject_en": "W50 · Triangles around the centre"
-      }
-    ],
+    "previous_answers": [],
     "challenges": [
       {
         "id": "consecutive-positive-odds-2026-w51",
@@ -187,17 +144,17 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-16 review v1"
+      "edition": "2026-12-18 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-16 review v1"
+      "edition": "2026-12-18 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-15T15:05:31.000Z",
-      "approved_edition": "2026-12-16 review v1",
-      "approved_source_sha256": "e8a3ff289c8fefbd964481bf20e7d64ded101a121ec2b7bb7ab40d5caae53924",
-      "approved_source_bytes": 13354
+      "recorded_at": "2026-12-17T14:49:36.000Z",
+      "approved_edition": "2026-12-18 review v1",
+      "approved_source_sha256": "3e1a80ddbaf5aea1cd731eff350a08818630416bd02698e8dd3b972868c74ded",
+      "approved_source_bytes": 9583
     }
   }
 }
