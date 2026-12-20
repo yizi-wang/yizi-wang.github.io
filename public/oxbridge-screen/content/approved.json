@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-18",
-  "edition": "2026-12-18 review v1",
+  "content_date": "2026-12-21",
+  "edition": "2026-12-21 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,128 +12,171 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月18日\n每日简报",
+    "headline": "12月21日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "china-grain-20261211",
-        "category": "时事 · 农业",
-        "headline": "中国粮食增产，单产提高是主因",
-        "headline_en": "China’s grain harvest grows mainly through higher yields",
-        "summary": "国家统计局 12 月 11 日公布，2026 年全国粮食总产量约 7.22 亿吨，同比增长 1.0%。播种面积增 0.2%，单位面积产量增 0.9%；增产主要来自同样大小的土地收得更多。",
-        "summary_en": "On 11 December, China’s statistics bureau reported a 2026 grain harvest of about 722 million tonnes, up 1.0%. Sown area increased by 0.2%, while yield per hectare rose by 0.9%; higher yields drove most of the gain.",
+        "id": "china-retail-20261215",
+        "category": "时事 · 消费",
+        "headline": "中国 11 月零售额同比增 0.5%",
+        "headline_en": "China’s November retail sales rise 0.5%",
+        "summary": "国家统计局 12 月 15 日公布，11 月社会消费品零售总额同比增 0.5%，扣除汽车后增 2.8%。两项增速都是名义增速；把汽车单列，可以看出它拉低了整体增幅。",
+        "summary_en": "On 15 December, China’s statistics bureau reported that November retail sales rose 0.5% year on year, or 2.8% excluding cars. Both rates are nominal; the gap shows how car sales pulled down overall growth.",
         "source": {
           "name": "国家统计局",
-          "url": "https://www.stats.gov.cn/sj/zxfb/202612/t20261211_1966059.html",
-          "published": "2026-12-11"
+          "url": "<https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966080.html?utm_source=chatgpt.com>",
+          "published": "2026-12-15"
         },
         "accent": "gold"
       },
       {
-        "id": "uk-cpi-20261216",
-        "category": "时事 · 物价",
-        "headline": "英国 11 月物价环比下降，同比仍涨",
-        "headline_en": "UK prices fall month on month but stay higher than a year ago",
-        "summary": "英国国家统计局 12 月 16 日公布，11 月消费价格指数比 10 月低 0.3%，但比去年同月高 3.6%。环比与同比用的参照点不同，两个方向可以同时成立。",
-        "summary_en": "The UK’s Office for National Statistics reported on 16 December that consumer prices fell 0.3% from October but were 3.6% higher than a year earlier. These measures can move in opposite directions because they use different baselines.",
+        "id": "eu-india-trade-20261216",
+        "category": "时事 · 贸易",
+        "headline": "欧盟与印度签署自贸协定",
+        "headline_en": "EU and India sign a free trade agreement",
+        "summary": "12 月 16 日，欧盟与印度签署自贸协定。按现有贸易额计，印度将削减或取消约 96.6% 的欧盟输印货物所适用的关税。协议仍待欧洲议会同意；签署并不等于立即降税。",
+        "summary_en": "The agreement signed on 16 December would reduce or remove tariffs on 96.6% of EU goods exports to India by current trade value. It still needs the European Parliament’s consent.",
         "source": {
-          "name": "英国国家统计局",
-          "url": "https://www.ons.gov.uk/economy/inflationandpriceindices/bulletins/consumerpriceinflation/november2026",
+          "name": "欧盟委员会",
+          "url": "<https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2838/IP_26_2838_EN.pdf?utm_source=chatgpt.com#page=1>",
           "published": "2026-12-16"
         },
         "accent": "aqua"
       },
       {
-        "id": "eu-business-wallets-20261211",
-        "category": "时事 · 公共服务",
-        "headline": "欧盟拟用数字凭证简化企业办事",
-        "headline_en": "EU reaches provisional deal on digital business credentials",
-        "summary": "欧盟理事会与欧洲议会 12 月 11 日就企业数字钱包达成临时协议。企业可用它出示已验证的执照或证明，并选择只分享办事所需的信息，减少跨境重复提交材料。",
-        "summary_en": "On 11 December, the EU Council and European Parliament reached a provisional agreement on digital business wallets. Companies could present verified credentials and share only the details needed, reducing repeated paperwork across borders.",
+        "id": "ecb-interest-rates-20261217",
+        "category": "时事 · 货币政策",
+        "headline": "欧洲央行加息 0.25 个百分点",
+        "headline_en": "ECB raises its key rates by 0.25 percentage points",
+        "summary": "12 月 17 日，欧洲央行宣布加息，存款机制利率将于 23 日升至 2.75%。央行不能直接压低能源价格，但提高融资成本可抑制需求，减少能源涨价向其他商品和服务传导。",
+        "summary_en": "The ECB announced the rise on 17 December. Its deposit rate reaches 2.75% on 23 December. Higher borrowing costs can cool demand and limit how far energy price increases spread.",
         "source": {
-          "name": "欧盟理事会",
-          "url": "https://www.consilium.europa.eu/en/press/press-releases/2026/12/11/european-business-wallets-council-and-parliament-strike-deal-on-digital-tools-to-simplify-interactions-with-public-authorities/",
-          "published": "2026-12-11"
+          "name": "欧洲央行",
+          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
+          "published": "2026-12-17"
         },
         "accent": "coral"
       },
       {
-        "id": "la-sc-h-superconductivity-20261216",
-        "category": "科技 · 材料",
-        "headline": "极高压力下，材料在约 −6°C 开始超导转变",
-        "headline_en": "Under extreme pressure, a material begins its superconducting transition near −6°C",
-        "summary": "12 月 16 日发表的实验发现，镧、钪和氢组成的材料在约 250 万倍大气压下，电阻在约 −6°C 开始急降；部分样品降到约 −30°C 时，电阻已低于仪器检测限。",
-        "summary_en": "A study published on 16 December found that a lanthanum–scandium–hydrogen compound’s resistance began to drop sharply near −6°C at about 2.5 million atmospheres. In some samples, resistance fell below the instrument’s detection limit at about −30°C.",
+        "id": "tree-rings-water-20261218",
+        "category": "科技 · 生态",
+        "headline": "树轮记录了树木如何用水",
+        "headline_en": "Tree rings record how trees use water",
+        "summary": "12 月 18 日发表的一项研究分析了约 500 个林地的树轮数据。研究估计，树木每损失一单位水所吸收的二氧化碳增加了，其中六成以上的增幅来自光合作用加快，而不是单靠减少失水。",
+        "summary_en": "A study published on 18 December analysed rings from about 500 forest sites. Faster photosynthesis accounted for more than 60% of the rise in carbon dioxide taken up per unit of water lost.",
         "source": {
-          "name": "马克斯·普朗克研究所",
-          "url": "https://www.mpsd.mpg.de/1254099/2026-12-guo-moll-nature-superconductor",
-          "published": "2026-12-16"
+          "name": "研究团队",
+          "url": "<https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/?utm_source=chatgpt.com>",
+          "published": "2026-12-18"
         },
         "accent": "gold"
       },
       {
-        "id": "atlantic-ocean-tracer-20261216",
-        "category": "科技 · 海洋",
-        "headline": "示踪剂找出大西洋深水的上升捷径",
-        "headline_en": "A tracer reveals a shortcut for deep Atlantic water",
-        "summary": "《自然》12 月 16 日发表研究。研究者用 22 年的化学示踪记录发现，一部分深水沿大西洋中脊的断裂带上升约 2,000 米。这为理解海水怎样在深层与较浅水层之间输送热量和碳提供了新线索。",
-        "summary_en": "A Nature study published on 16 December used 22 years of chemical tracer records to show that some deep water rose about 2,000 metres through a fracture zone in the Mid-Atlantic Ridge. The route helps explain how ocean circulation moves heat and carbon between depths.",
+        "id": "graphene-cavity-20261217",
+        "category": "科技 · 材料",
+        "headline": "微小空腔如何帮助探测石墨烯？",
+        "headline_en": "Tiny cavities help probe graphene",
+        "summary": "12 月 17 日，康奈尔大学团队发表实验：在接近绝对零度的环境下，微小空腔将太赫兹电磁波限制在石墨烯附近。测量它们的相互作用，让研究者能探查材料对电磁场的响应。",
+        "summary_en": "In a study published on 17 December, Cornell researchers confined terahertz waves near graphene at temperatures close to absolute zero. The interaction lets them probe the material’s response to electromagnetic fields.",
         "source": {
-          "name": "Nature",
-          "url": "https://www.nature.com/articles/s41586-026-11426-2",
-          "published": "2026-12-16"
+          "name": "康奈尔大学",
+          "url": "<https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response?utm_source=chatgpt.com>",
+          "published": "2026-12-17"
         },
         "accent": "aqua"
       },
       {
-        "id": "cohesin-ctcf-20261216",
-        "category": "科技 · 细胞生物学",
-        "headline": "细胞如何让套住 DNA 的蛋白环不松开？",
-        "headline_en": "How do cells keep protein rings attached to DNA?",
-        "summary": "12 月 16 日发表的研究发现，蛋白 CTCF 会占住一个结合位点，妨碍负责释放黏连蛋白的 WAPL 结合。这个分子层面的竞争，解释了细胞如何让某些黏连蛋白环继续留在 DNA 上。",
-        "summary_en": "Research published on 16 December showed that the protein CTCF occupies a binding site and blocks the release factor WAPL from using it. This molecular competition helps explain how cells keep some cohesin rings attached to DNA.",
+        "id": "river-delta-mud-20261217",
+        "category": "科技 · 地球科学",
+        "headline": "三角洲越大，为什么越能留住泥？",
+        "headline_en": "Why can a larger delta trap more mud?",
+        "summary": "加州大学河滨分校 12 月 17 日介绍的三维模拟显示：细泥比沙沉得慢，能进入更远的泛滥平原。沉积造出的平原越大，就越能拦住新的细泥。这解释了为什么恢复河流向三角洲输沙，可能让沉积效应随时间增强。",
+        "summary_en": "In simulations reported on 17 December, fine mud settled more slowly than sand and travelled farther onto floodplains. More mud built more land, which in turn trapped more mud.",
         "source": {
-          "name": "荷兰癌症研究所",
-          "url": "https://www.nki.nl/news-events/news/how-mighty-molecular-machines-keep-our-dna-in-shape/",
-          "published": "2026-12-16"
+          "name": "研究团队",
+          "url": "<https://news.ucr.edu/articles/2026/12/17/research-raises-hope-sinking-deltas?utm_source=chatgpt.com>",
+          "published": "2026-12-17"
         },
         "accent": "coral"
       }
     ]
   },
   "weekly": {
-    "week": "2026-W51",
-    "previous_week": "2026-W50",
-    "previous_answers": [],
-    "challenges": [
+    "week": "2026-W52",
+    "previous_week": "2026-W51",
+    "previous_answers": [
       {
         "id": "consecutive-positive-odds-2026-w51",
         "subject": "入门 · 哪些数能用连续奇数凑出来？",
         "subject_en": "Starter · Sums of consecutive odd numbers",
+        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
         "headline": "21 可以写成 5＋7＋9；22 可以吗？找出所有能写成至少两个连续正奇数之和的正整数，并证明没有漏掉。",
         "headline_en": "Since 21 = 5 + 7 + 9, can you write 22 in the same way? Classify the positive integers that are sums of at least two consecutive positive odd numbers, and prove your classification.",
+        "result": "恰好是 4 的正倍数与奇合数。",
+        "result_en": "Exactly the positive multiples of 4 and the odd composite numbers.",
+        "explanation": "长度为 k 的和可写成 k(k+2r)，r≥0。偶数长度必得到 4 的倍数，任意 4 的正倍数都可用两项写出；奇数长度得到奇合数，反过来用一对从小到大的奇因数就能构造。22 不行。",
+        "explanation_en": "A run of k terms sums to k(k+2r), where r≥0. Use two terms for multiples of 4, and an odd factor pair for odd composites. 22 is not possible.",
         "accent": "gold",
-        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
-        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
         "visual": "question"
       },
       {
         "id": "battery-test-order-2026-w51",
         "subject": "挑战 · 先试哪节电池？",
         "subject_en": "Challenge · Which battery should you test first?",
+        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
         "headline": "三节电池可独立测试。A、B、C 的测试时间分别为 4、1、5 秒，能用的概率分别为 50%、25%、80%，彼此独立。找到第一节能用的就停，否则测完三节。怎样排顺序能让平均测试时间最短？能给任意多节电池找一个通用规则吗？",
         "headline_en": "Batteries A, B and C take 4, 1 and 5 seconds to test, and work with independent probabilities of 50%, 25% and 80%, respectively. Stop at the first working battery or after all three tests. Which order minimises the expected time? Find a rule for any number of batteries.",
+        "result": "B → C → A，平均 5.35 秒。",
+        "result_en": "Test B, then C, then A: the expected time is 5.35 seconds.",
+        "explanation": "比较相邻两节的先后：若测试时间为 t、可用概率为 p，应把 p/t 较大的排在前面。",
+        "explanation_en": "Swapping neighbouring tests shows that they should be ordered by decreasing probability of working per second of test time.",
         "accent": "aqua",
-        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
-        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
         "visual": "question"
       },
       {
         "id": "pairwise-averaging-2026-w51",
         "subject": "拓展 · 一次平均两个，最后能全相等吗？",
         "subject_en": "Stretch · Can pairwise averaging make every card equal?",
+        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
         "headline": "三张卡上写着 0、0、3。每次任选两张，把两张的数都改成它们的平均数。能在有限步内让三张相等吗？如果有 n 张卡，哪些 n 能保证任意一组整数都可以这样变得全相等？",
         "headline_en": "Three cards show 0, 0 and 3. In one move, replace the numbers on any two cards with their average. Can you make all three equal in finitely many moves? For which values of n does this work for every starting list of n integers?",
+        "result": "0、0、3 不可能在有限步内相等。",
+        "result_en": "The cards 0, 0, 3 cannot all reach 1: every entry remains an integer multiple of 3 divided by a power of 2.",
+        "explanation": "平均值必须是 1，但从 0、0、3 出发，每个数始终可写成 3 的整数倍除以 2 的幂。一般地，能保证成功的 n 恰为 2 的幂：必要性看 0、…、0、1；充分性把两半各自平均，再跨两半一一配对平均。",
+        "explanation_en": "In general, exactly the powers of 2 work. A single 1 among zeros proves necessity; averaging each half and then matching entries across the two halves proves sufficiency.",
+        "accent": "coral",
+        "visual": "question"
+      }
+    ],
+    "challenges": [
+      {
+        "id": "grid-diagonal-2026-w52",
+        "subject": "入门 · 一条对角线穿过多少格？",
+        "subject_en": "Starter · Crossing a grid",
+        "headline": "在 6×9 的方格纸上，从左下角画到右上角。线段穿过多少个小格的内部？不把只碰到顶点的小格算进去。推广到任意 m×n 方格纸，并证明你的公式。",
+        "headline_en": "On a 6×9 grid, draw the diagonal from bottom left to top right. How many square interiors does it cross? Do not count squares touched only at a corner. Find and prove a formula for an m×n grid.",
+        "accent": "gold",
+        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
+        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
+        "visual": "question"
+      },
+      {
+        "id": "waiting-allowance-2026-w52",
+        "subject": "挑战 · 两个人该各等多久？",
+        "subject_en": "Challenge · Splitting waiting time",
+        "headline": "两人独立地在 12:00 至 13:00 之间均匀随机到达。先到的人最多等自己分到的时长。两人的等待时长加起来是 30 分钟。怎么分配，才能让见面的概率最大？如果总时长改成 T 分钟（0≤T≤60），最大概率是多少？",
+        "headline_en": "Two people arrive independently and uniformly at random between noon and 1 pm. Whoever arrives first waits up to their allotted time. Their waiting allowances add to 30 minutes. How should they split the time to maximise the chance of meeting? What is the maximum if the total is T minutes, with 0≤T≤60?",
+        "accent": "aqua",
+        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
+        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
+        "visual": "question"
+      },
+      {
+        "id": "two-step-champions-2026-w52",
+        "subject": "拓展 · 能恰好有两位两步冠军吗？",
+        "subject_en": "Stretch · Two-step champions",
+        "headline": "联赛里每对选手比一场，没有平局。若一位选手对其他每个人都能直接击败，或能找到一位自己击败过、且击败过对方的中间人，就叫「两步冠军」。证明至少有一位两步冠军。能恰好有两位吗？",
+        "headline_en": "Every pair of players meets once; there are no draws. A two-step champion has, for every other player, either beaten them directly or beaten someone who beat them. Prove at least one exists. Can there be exactly two?",
         "accent": "coral",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
@@ -144,17 +187,15 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-18 review v1"
+      "edition": "2026-12-21 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-18 review v1"
+      "edition": "2026-12-21 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-17T14:49:36.000Z",
-      "approved_edition": "2026-12-18 review v1",
-      "approved_source_sha256": "3e1a80ddbaf5aea1cd731eff350a08818630416bd02698e8dd3b972868c74ded",
-      "approved_source_bytes": 9583
+      "recorded_at": "2026-12-20T11:43:40.000Z",
+      "approved_edition": "2026-12-21 review v1"
     }
   }
 }
