@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-21",
-  "edition": "2026-12-21 review v1",
+  "content_date": "2026-12-22",
+  "edition": "2026-12-22 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,90 +12,90 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月21日\n每日简报",
+    "headline": "12月22日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "china-retail-20261215",
-        "category": "时事 · 消费",
-        "headline": "中国 11 月零售额同比增 0.5%",
-        "headline_en": "China’s November retail sales rise 0.5%",
-        "summary": "国家统计局 12 月 15 日公布，11 月社会消费品零售总额同比增 0.5%，扣除汽车后增 2.8%。两项增速都是名义增速；把汽车单列，可以看出它拉低了整体增幅。",
-        "summary_en": "On 15 December, China’s statistics bureau reported that November retail sales rose 0.5% year on year, or 2.8% excluding cars. Both rates are nominal; the gap shows how car sales pulled down overall growth.",
+        "id": "boj-rate-20261218",
+        "category": "时事 · 经济",
+        "headline": "日本央行把政策利率上调至 1.5%",
+        "headline_en": "Bank of Japan raises its policy rate to 1.5%",
+        "summary": "日本央行 12 月 18 日宣布，将银行间隔夜拆借利率目标从约 1.25% 提至约 1.5%，21 日生效。这个利率管的是银行之间借一晚的资金，却会逐步影响家庭和企业的借贷成本。",
+        "summary_en": "The Bank of Japan announced on 18 December that it would raise its overnight interbank rate target from about 1.25% to 1.5%, effective 21 December. The rate applies to overnight loans between banks but can influence what households and businesses pay to borrow.",
         "source": {
-          "name": "国家统计局",
-          "url": "https://www.stats.gov.cn/sj/zxfbhjd/202612/t20261215_1966080.html?utm_source=chatgpt.com",
-          "published": "2026-12-15"
-        },
-        "accent": "gold"
-      },
-      {
-        "id": "eu-india-trade-20261216",
-        "category": "时事 · 贸易",
-        "headline": "欧盟与印度签署自贸协定",
-        "headline_en": "EU and India sign a free trade agreement",
-        "summary": "12 月 16 日，欧盟与印度签署自贸协定。按现有贸易额计，印度将削减或取消约 96.6% 的欧盟输印货物所适用的关税。协议仍待欧洲议会同意；签署并不等于立即降税。",
-        "summary_en": "The agreement signed on 16 December would reduce or remove tariffs on 96.6% of EU goods exports to India by current trade value. It still needs the European Parliament’s consent.",
-        "source": {
-          "name": "欧盟委员会",
-          "url": "https://ec.europa.eu/commission/presscorner/api/files/document/print/en/ip_26_2838/IP_26_2838_EN.pdf?utm_source=chatgpt.com#page=1",
-          "published": "2026-12-16"
-        },
-        "accent": "aqua"
-      },
-      {
-        "id": "ecb-interest-rates-20261217",
-        "category": "时事 · 货币政策",
-        "headline": "欧洲央行加息 0.25 个百分点",
-        "headline_en": "ECB raises its key rates by 0.25 percentage points",
-        "summary": "12 月 17 日，欧洲央行宣布加息，存款机制利率将于 23 日升至 2.75%。央行不能直接压低能源价格，但提高融资成本可抑制需求，减少能源涨价向其他商品和服务传导。",
-        "summary_en": "The ECB announced the rise on 17 December. Its deposit rate reaches 2.75% on 23 December. Higher borrowing costs can cool demand and limit how far energy price increases spread.",
-        "source": {
-          "name": "欧洲央行",
-          "url": "https://www.ecb.europa.eu/press/pr/date/2026/html/ecb.mp261217~97b834c192.en.html",
-          "published": "2026-12-17"
-        },
-        "accent": "coral"
-      },
-      {
-        "id": "tree-rings-water-20261218",
-        "category": "科技 · 生态",
-        "headline": "树轮记录了树木如何用水",
-        "headline_en": "Tree rings record how trees use water",
-        "summary": "12 月 18 日发表的一项研究分析了约 500 个林地的树轮数据。研究估计，树木每损失一单位水所吸收的二氧化碳增加了，其中六成以上的增幅来自光合作用加快，而不是单靠减少失水。",
-        "summary_en": "A study published on 18 December analysed rings from about 500 forest sites. Faster photosynthesis accounted for more than 60% of the rise in carbon dioxide taken up per unit of water lost.",
-        "source": {
-          "name": "研究团队",
-          "url": "https://www.washington.edu/news/2026/12/18/trees-ramp-up-photosynthesis-in-response-to-rising-co2-levels/?utm_source=chatgpt.com",
+          "name": "日本央行",
+          "url": "https://www.boj.or.jp/en/mopo/mpmdeci/mpr_2026/k261218a.pdf",
           "published": "2026-12-18"
         },
         "accent": "gold"
       },
       {
-        "id": "graphene-cavity-20261217",
-        "category": "科技 · 材料",
-        "headline": "微小空腔如何帮助探测石墨烯？",
-        "headline_en": "Tiny cavities help probe graphene",
-        "summary": "12 月 17 日，康奈尔大学团队发表实验：在接近绝对零度的环境下，微小空腔将太赫兹电磁波限制在石墨烯附近。测量它们的相互作用，让研究者能探查材料对电磁场的响应。",
-        "summary_en": "In a study published on 17 December, Cornell researchers confined terahertz waves near graphene at temperatures close to absolute zero. The interaction lets them probe the material’s response to electromagnetic fields.",
+        "id": "england-bus-20261217",
+        "category": "时事 · 交通",
+        "headline": "英格兰计划让 16 至 17 岁青少年免费乘公交",
+        "headline_en": "England plans free buses for 16- and 17-year-olds",
+        "summary": "英国政府 12 月 17 日宣布，计划从 2028 年 4 月起，让英格兰的 16 至 17 岁青少年免费乘公交。免去通勤车费，可以让原本因交通费用而难以到达的学校、培训场所和工作地点多一些选择。",
+        "summary_en": "On 17 December, the UK government announced plans for free bus travel for 16- and 17-year-olds in England from April 2028. Removing fares could make more schools, training opportunities and jobs accessible to young people.",
         "source": {
-          "name": "康奈尔大学",
-          "url": "https://news.cornell.edu/stories/2026/12/tiny-cavities-trap-light-probe-graphenes-electromagnetic-response?utm_source=chatgpt.com",
+          "name": "英国政府",
+          "url": "https://www.gov.uk/government/news/pms-10-year-plan-for-britain-end-to-rip-off-rail-fares-and-free-bus-travel-for-16-and-17-year-olds-17-december-2026",
           "published": "2026-12-17"
         },
         "accent": "aqua"
       },
       {
-        "id": "river-delta-mud-20261217",
-        "category": "科技 · 地球科学",
-        "headline": "三角洲越大，为什么越能留住泥？",
-        "headline_en": "Why can a larger delta trap more mud?",
-        "summary": "加州大学河滨分校 12 月 17 日介绍的三维模拟显示：细泥比沙沉得慢，能进入更远的泛滥平原。沉积造出的平原越大，就越能拦住新的细泥。这解释了为什么恢复河流向三角洲输沙，可能让沉积效应随时间增强。",
-        "summary_en": "In simulations reported on 17 December, fine mud settled more slowly than sand and travelled farther onto floodplains. More mud built more land, which in turn trapped more mud.",
+        "id": "canada-emissions-20261217",
+        "category": "时事 · 环境",
+        "headline": "加拿大电力排放降幅远大于全国降幅",
+        "headline_en": "Canada’s electricity emissions fall faster than the national total",
+        "summary": "加拿大 12 月 17 日发布的报告显示，2024 年全国温室气体排放比 2005 年低 15.4%，电力行业则下降了 57%，部分原因是逐步退出燃煤发电。把各行业拆开看，才能找到全国减排主要来自哪里。",
+        "summary_en": "Canada’s 17 December report shows that national greenhouse-gas emissions in 2024 were 15.4% below 2005 levels, while electricity-sector emissions fell 57%, partly as coal power was phased out. The sector breakdown shows where much of the progress came from.",
         "source": {
-          "name": "研究团队",
-          "url": "https://news.ucr.edu/articles/2026/12/17/research-raises-hope-sinking-deltas?utm_source=chatgpt.com",
+          "name": "加拿大政府",
+          "url": "https://www.canada.ca/en/environment-climate-change/news/2026/12/government-of-canada-submits-its-latest-report-on-progress-to-reduce-greenhouse-gas-emissions-and-efforts-to-address-climate-change.html",
           "published": "2026-12-17"
+        },
+        "accent": "coral"
+      },
+      {
+        "id": "cornell-superconductor-20261216",
+        "category": "科技 · 材料",
+        "headline": "AI 预测超导温度，实验测得 2.98 K",
+        "headline_en": "AI predicts a crystal’s superconducting temperature",
+        "summary": "12 月 16 日，研究团队报道，模型根据晶体中相邻原子的性质，预测一种铂、铅、铋晶体在 2.93 K 转为超导。实验实测 2.98 K，相差仅 0.05 K。模型先筛材料，再由实验验证。",
+        "summary_en": "On 16 December, researchers reported that a model using properties of neighbouring atoms predicted a superconducting transition at 2.93 K for a platinum–lead–bismuth crystal. The measured value was 2.98 K, a difference of 0.05 K. The model screens candidates; experiments test them.",
+        "source": {
+          "name": "康奈尔大学",
+          "url": "https://news.cornell.edu/stories/2026/12/chemical-clue-leads-custom-ai-model-new-family-superconductors",
+          "published": "2026-12-16"
+        },
+        "accent": "gold"
+      },
+      {
+        "id": "caltech-collision-20261218",
+        "category": "科技 · 物理",
+        "headline": "用 104 个量子比特模拟粒子碰撞",
+        "headline_en": "104 qubits simulate a particle collision",
+        "summary": "加州理工学院 12 月 18 日介绍，团队用 104 个量子比特运行了一个简化的粒子碰撞模型，并看到生成较重粒子的迹象。研究者在计算途中读取部分量子比特，用测量结果决定下一步操作。",
+        "summary_en": "On 18 December, Caltech reported a simplified particle-collision simulation run on 104 qubits, with signatures of a heavier particle forming. Mid-circuit measurements of some qubits guided subsequent operations.",
+        "source": {
+          "name": "加州理工学院",
+          "url": "https://www.caltech.edu/about/news/breakthrough-simulation-of-high-energy-particle-collisions-on-a-quantum-computer",
+          "published": "2026-12-18"
+        },
+        "accent": "aqua"
+      },
+      {
+        "id": "ucsd-active-waves-20261216",
+        "category": "科技 · 生物物理",
+        "headline": "随机抖动，反而可能让波纹持续",
+        "headline_en": "Random jostling could keep ripples going",
+        "summary": "加州大学圣迭戈分校 12 月 16 日介绍的一项研究用旋转的海星胚胎建模：阻力会让波纹消散，随机碰撞却可能不断激起新的波纹。团队也用实测数据区分了两件事：胚胎同步打转，不等于有波穿过整个排列。",
+        "summary_en": "In a study featured by UC San Diego on 16 December, a model of spinning starfish embryos showed how random jostling could keep re-exciting ripples that drag would otherwise damp. The observed embryos spun in sync, but the data did not show a travelling wave.",
+        "source": {
+          "name": "加州大学圣迭戈分校",
+          "url": "https://today.ucsd.edu/story/noise-is-the-hidden-ingredient-that-makes-living-crystals-ripple",
+          "published": "2026-12-16"
         },
         "accent": "coral"
       }
@@ -187,15 +187,15 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-21 review v1"
+      "edition": "2026-12-22 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-21 review v1"
+      "edition": "2026-12-22 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-20T11:43:40.000Z",
-      "approved_edition": "2026-12-21 review v1"
+      "recorded_at": "2026-12-22T07:16:03.000Z",
+      "approved_edition": "2026-12-22 review v1"
     }
   }
 }
