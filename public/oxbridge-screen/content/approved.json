@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-24",
-  "edition": "2026-12-24 review v1",
+  "content_date": "2026-12-25",
+  "edition": "2026-12-25 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,90 +12,90 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月24日\n每日简报",
+    "headline": "12月25日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "private-projects-20261222",
-        "category": "时事 · 经济",
-        "headline": "中国完善民企参与重大项目机制",
-        "headline_en": "China expands private participation in major projects",
-        "summary": "12 月 22 日，国家发展改革委介绍八部门联合出台的方案。相关部门将定期公布项目清单，并通过招标等方式公平选择参与企业；铁路、电网及新兴产业项目将提供更多投资机会。",
-        "summary_en": "On 22 December, China’s economic planner outlined a plan to expand private investment in major projects. Authorities will publish project lists and select companies through procedures such as competitive bidding.",
+        "id": "shenzhen-sleeper-20261221",
+        "category": "时事 · 交通",
+        "headline": "深圳高铁动卧扩容，跨城出行有更多选择",
+        "headline_en": "Shenzhen expands overnight high-speed rail services",
+        "summary": "12 月 21 日，深圳公布新铁路运行图：12 月 28 日起，深圳北站动卧列车由 26 列增至 36 列，周中由 4 列增至 12 列。香港西九龙至上海虹桥的动卧也将延伸至南京南站。",
+        "summary_en": "On 21 December, Shenzhen announced a new timetable from 28 December. Shenzhen North sleeper services rise from 26 to 36, and midweek services from four to twelve. The Hong Kong–Shanghai sleeper will extend to Nanjing.",
         "source": {
-          "name": "国家发展改革委",
-          "url": "https://www.ndrc.gov.cn/xxgk/jd/jd/202612/t20261221_1410728.html",
-          "published": "2026-12-22"
+          "name": "深圳市政府门户网站",
+          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13119651.html",
+          "published": "2026-12-21"
         },
         "accent": "gold"
       },
       {
-        "id": "salmon-strategy-20261221",
-        "category": "时事 · 环境",
-        "headline": "英格兰启动十年野生鲑鱼恢复计划",
-        "headline_en": "England launches a ten-year salmon recovery plan",
-        "summary": "12 月 21 日，英格兰环境署公布恢复计划。该地区 42 条主要鲑鱼河流中，95% 的鲑鱼种群面临长期存续风险。计划将改善水质、修复鱼类洄游通道，并首先在五个流域探索恢复措施。",
-        "summary_en": "On 21 December, England launched a salmon recovery strategy. Populations in 95% of its 42 main salmon rivers are at risk. It aims to improve water quality and fish migration routes, starting with plans for five priority catchments.",
+        "id": "thai-policy-rate-20261223",
+        "category": "时事 · 经济",
+        "headline": "泰国央行维持 1% 基准利率",
+        "headline_en": "Thailand keeps its policy rate at 1%",
+        "summary": "12 月 23 日，泰国央行一致决定维持 1% 的政策利率，并预计 2027 年经济增长 2.4%。较低利率有助于降低融资成本、支持复苏，但中小企业贷款仍在收缩，说明降息效果并不会均匀传导。",
+        "summary_en": "On 23 December, Thailand’s central bank held its policy rate at 1%, forecasting 2.4% growth in 2027. Low rates ease borrowing costs, but lending to small businesses continues to shrink.",
         "source": {
-          "name": "英国环境署",
-          "url": "https://www.gov.uk/government/news/new-10-year-strategy-to-restore-englands-wild-salmon-populations",
-          "published": "2026-12-21"
+          "name": "泰国央行",
+          "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
+          "published": "2026-12-23"
         },
         "accent": "aqua"
       },
       {
-        "id": "us-population-20261217",
-        "category": "时事 · 人口",
-        "headline": "美国人口增长率降至 0.15%",
-        "headline_en": "US population growth slows to 0.15%",
-        "summary": "美国人口普查局 12 月 17 日估计，截至 2026 年 7 月的一年间，人口增速从上一年的 0.52% 降至 0.15%。出生人数仍多于死亡人数，但迁出美国的人数超过迁入人数，抵消了部分自然增长。",
-        "summary_en": "On 17 December, the US Census Bureau estimated that annual population growth to July 2026 slowed from 0.52% to 0.15%. Births still exceeded deaths, but more people left the country than entered, offsetting part of the natural increase.",
+        "id": "uk-energy-approval-20261222",
+        "category": "时事 · 能源",
+        "headline": "英国今年批准 15 项大型能源工程",
+        "headline_en": "Britain approves 15 major energy projects this year",
+        "summary": "12 月 22 日，英国批准林肯郡一项大型太阳能发电工程，使今年获批的重大能源项目达到 15 项。其中还包括海上风电和海底输电线路：增加电源的同时，也要扩大电网输送能力。",
+        "summary_en": "On 22 December, Britain approved a Lincolnshire solar farm, its 15th major energy project this year. Offshore wind farms and undersea cables are also included: new power sources need adequate grid capacity.",
         "source": {
-          "name": "美国人口普查局",
-          "url": "https://www.census.gov/newsroom/press-releases/2026/net-international-migration-historic-low.html",
-          "published": "2026-12-17"
+          "name": "英国能源安全与净零部",
+          "url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
+          "published": "2026-12-22"
         },
         "accent": "coral"
       },
       {
-        "id": "lithium-ammonia-20261221",
-        "category": "科技 · 化学",
-        "headline": "用电能在常温常压下合成氨？",
-        "headline_en": "Making ammonia with electricity at room conditions?",
-        "summary": "MIT 12 月 21 日报道，锂可帮助打断氮分子中的强键，再结合质子生成氨。实验通过调整电解液，使接近 100% 的输入电荷用于生成氨，有望实现常温常压制氨。",
-        "summary_en": "MIT reported on 21 December that lithium helps split nitrogen molecules, which then form ammonia with protons. By tuning electrolytes, experiments directed almost all input charge into ammonia production, a step towards synthesis at room conditions.",
+        "id": "heps-operation-20261223",
+        "category": "科技 · 物理",
+        "headline": "北京高能同步辐射光源正式运行",
+        "headline_en": "Beijing’s high-energy synchrotron begins operations",
+        "summary": "12 月 23 日，高能同步辐射光源通过国家验收并面向全球开放。接近光速的电子在磁场中改变运动方向，产生高亮度 X 射线，帮助研究者观察电池材料内部结构及其变化过程。",
+        "summary_en": "On 23 December, China’s High Energy Photon Source passed national acceptance and opened to global researchers. Magnetic fields deflect near-light-speed electrons, creating bright X-rays that reveal changes inside materials such as batteries.",
         "source": {
-          "name": "麻省理工学院",
-          "url": "https://news.mit.edu/2026/study-opens-route-toward-more-sustainable-ammonia-production-1221",
-          "published": "2026-12-21"
+          "name": "中国科学院高能物理研究所",
+          "url": "https://www.ihep.cas.cn/xwdt2022/rd/202612/t20261223_8328453.html",
+          "published": "2026-12-23"
         },
         "accent": "gold"
       },
       {
-        "id": "laser-feedback-20261221",
-        "category": "科技 · 光学",
-        "headline": "把 1.5 米光路藏进一块芯片",
-        "headline_en": "A 1.5-metre optical path on a chip",
-        "summary": "瑞典查尔姆斯理工大学 12 月 21 日介绍，团队把约 1.5 米长的光波导盘成螺旋，集成在芯片上。将一部分产生的光送回系统形成反馈，输出光的频率波动降到驱动激光的约 1/15，有望用于精密测量。",
-        "summary_en": "On 21 December, Chalmers University described a 1.5-metre optical waveguide coiled onto a chip. Feeding light back into the system cut output frequency fluctuations to about one-fifteenth of those of the driving laser, useful for precision measurement.",
+        "id": "plastic-nutrients-20261224",
+        "category": "科技 · 生物工程",
+        "headline": "废塑料能变成营养物质吗？",
+        "headline_en": "Can plastic waste become nutrients?",
+        "summary": "MIT 12 月 24 日报道，团队先将废塑料分解成较小的有机酸，再利用经过基因改造的细菌将其转化为维生素 B2、β-胡萝卜素和蛋白质。实验展示了新的废物利用途径；用于食品尚需安全评估。",
+        "summary_en": "MIT reported on 24 December that engineers broke plastic waste into small organic acids and used modified bacteria to make vitamin B2, beta-carotene and proteins. Food applications still require safety checks.",
         "source": {
-          "name": "查尔姆斯理工大学",
-          "url": "https://www.chalmers.se/en/current/news/mc2-new-laser-system-on-a-chip-delivers-extreme-precision/",
-          "published": "2026-12-21"
+          "name": "麻省理工学院",
+          "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
+          "published": "2026-12-24"
         },
         "accent": "aqua"
       },
       {
-        "id": "sense-uncertainty-20261221",
+        "id": "single-shot-learning-20261223",
         "category": "科技 · 神经科学",
-        "headline": "大脑能察觉自己听得有多准吗？",
-        "headline_en": "Can the brain tell how accurately it hears?",
-        "summary": "12 月 21 日发表的研究让人判断声音的方向和音高，并用计算模型给出可能答案的概率分布。声音越难辨别，人的信心通常越低，与模型预测相近，说明大脑不仅作出判断，也能估计判断有多可靠。",
-        "summary_en": "A 21 December study compared people judging sound direction and pitch with models predicting a distribution of answers. Human confidence fell when the sounds were more ambiguous, suggesting that the brain estimates how reliable its perceptions are.",
+        "headline": "大脑为什么能迅速学会新事物？",
+        "headline_en": "How can the brain learn something new so quickly?",
+        "summary": "12 月 23 日发表的研究发现，小鼠视觉皮层的部分神经元会出现持续较久的电信号，强化同时活跃的突触连接。阻断该信号后，小鼠无法学会实验中新的视频与奖励的关联，为快速学习提供了机制线索。",
+        "summary_en": "A 23 December study found that long electrical signals in mouse visual-cortex neurons strengthen active synapses. Blocking these signals prevented mice learning a new video-reward association, suggesting a mechanism for rapid learning.",
         "source": {
           "name": "麻省理工学院",
-          "url": "https://news.mit.edu/2026/study-finds-brain-knows-when-its-sensory-perceptions-may-be-off-1221",
-          "published": "2026-12-21"
+          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
+          "published": "2026-12-23"
         },
         "accent": "coral"
       }
@@ -187,15 +187,15 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-24 review v1"
+      "edition": "2026-12-25 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-24 review v1"
+      "edition": "2026-12-25 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-24T01:09:39.000Z",
-      "approved_edition": "2026-12-24 review v1"
+      "recorded_at": "2026-12-24T14:30:47.000Z",
+      "approved_edition": "2026-12-25 review v1"
     }
   }
 }
