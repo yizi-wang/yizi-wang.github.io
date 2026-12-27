@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-25",
-  "edition": "2026-12-25 review v1",
+  "content_date": "2026-12-28",
+  "edition": "2026-12-28 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,143 +12,99 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月25日\n每日简报",
+    "headline": "12月28日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "shenzhen-sleeper-20261221",
+        "id": "beijing-metro-22-20261226",
         "category": "时事 · 交通",
-        "headline": "深圳高铁动卧扩容，跨城出行有更多选择",
-        "headline_en": "Shenzhen expands overnight high-speed rail services",
-        "summary": "12 月 21 日，深圳公布新铁路运行图：12 月 28 日起，深圳北站动卧列车由 26 列增至 36 列，周中由 4 列增至 12 列。香港西九龙至上海虹桥的动卧也将延伸至南京南站。",
-        "summary_en": "On 21 December, Shenzhen announced a new timetable from 28 December. Shenzhen North sleeper services rise from 26 to 36, and midweek services from four to twelve. The Hong Kong–Shanghai sleeper will extend to Nanjing.",
+        "headline": "京冀首条跨省地铁开通",
+        "headline_en": "First Beijing–Hebei metro line opens",
+        "summary": "12 月 26 日，京冀首条跨省地铁 22 号线开通试运营，全长约 78 公里、设 20 站。从河北燕郊到北京红庙只需约 37 分钟，跨省通勤也能直接接入北京地铁网。",
+        "summary_en": "On 26 December, the first Beijing–Hebei cross-provincial metro line, Line 22 opened for trial operations. The 78 km line has 20 stations. Travelling from Yanjiao in Hebei to Hongmiao in Beijing takes about 37 minutes, linking cross-provincial commuters to the city's metro network.",
         "source": {
-          "name": "深圳市政府门户网站",
-          "url": "https://www.sz.gov.cn/cn/xxgk/zfxxgj/zwdt/content/post_13119651.html",
-          "published": "2026-12-21"
+          "name": "北京市政府门户网站",
+          "url": "https://www.beijing.gov.cn/gate/big5/www.beijing.gov.cn/fuwu/bmfw/sy/jrts/202612/t20261226_5019322.html",
+          "published": "2026-12-26"
         },
         "accent": "gold"
       },
       {
-        "id": "thai-policy-rate-20261223",
+        "id": "uk-gdp-20261222",
         "category": "时事 · 经济",
-        "headline": "泰国央行维持 1% 基准利率",
-        "headline_en": "Thailand keeps its policy rate at 1%",
-        "summary": "12 月 23 日，泰国央行一致决定维持 1% 的政策利率，并预计 2027 年经济增长 2.4%。较低利率有助于降低融资成本、支持复苏，但中小企业贷款仍在收缩，说明降息效果并不会均匀传导。",
-        "summary_en": "On 23 December, Thailand’s central bank held its policy rate at 1%, forecasting 2.4% growth in 2027. Low rates ease borrowing costs, but lending to small businesses continues to shrink.",
+        "headline": "经济增长，居民收入也会增加吗？",
+        "headline_en": "Does GDP growth raise household incomes?",
+        "summary": "英国国家统计局 12 月 22 日将第三季度 GDP 环比增长率由 0.7% 修订为 0.6%，但人均实际可支配收入没有增长。GDP 衡量经济产出，居民收入还取决于工资、物价、税收等因素。",
+        "summary_en": "On 22 December, the UK statistics office revised third-quarter GDP growth from 0.7% to 0.6%. Real disposable income per person was unchanged. GDP measures output; household income also depends on wages, prices, taxes and other factors.",
         "source": {
-          "name": "泰国央行",
-          "url": "https://www.bot.or.th/en/news-and-media/news/mpc/news-20261223-cFdhSu6i.html",
-          "published": "2026-12-23"
+          "name": "英国国家统计局",
+          "url": "https://www.ons.gov.uk/economy/grossdomesticproductgdp/bulletins/quarterlynationalaccounts/JulytoSeptember2026",
+          "published": "2026-12-22"
         },
         "accent": "aqua"
       },
       {
-        "id": "uk-energy-approval-20261222",
-        "category": "时事 · 能源",
-        "headline": "英国今年批准 15 项大型能源工程",
-        "headline_en": "Britain approves 15 major energy projects this year",
-        "summary": "12 月 22 日，英国批准林肯郡一项大型太阳能发电工程，使今年获批的重大能源项目达到 15 项。其中还包括海上风电和海底输电线路：增加电源的同时，也要扩大电网输送能力。",
-        "summary_en": "On 22 December, Britain approved a Lincolnshire solar farm, its 15th major energy project this year. Offshore wind farms and undersea cables are also included: new power sources need adequate grid capacity.",
+        "id": "county-water-cleanup-20261225",
+        "category": "时事 · 环境",
+        "headline": "县城黑臭水体治理设定新目标",
+        "headline_en": "New targets for cleaning polluted county waterways",
+        "summary": "生态环境部 12 月 25 日介绍治理计划：到 2028 年消除 60% 的县城黑臭水体，2030 年达到 90% 以上。重点是修好污水收集管网、减少污染物进入水体，并持续监测水质。",
+        "summary_en": "On 25 December, China’s environment ministry outlined a plan to eliminate 60% of black and foul-smelling county-town waterways by 2028 and at least 90% by 2030. Its priorities include repairing sewer networks, reducing pollution inputs and monitoring water quality.",
         "source": {
-          "name": "英国能源安全与净零部",
-          "url": "https://www.gov.uk/government/news/energy-leads-governments-drive-to-reindustrialise-britain",
-          "published": "2026-12-22"
+          "name": "生态环境部",
+          "url": "https://www.mee.gov.cn/ywdt/zbft/202612/t20261225_1192193.shtml",
+          "published": "2026-12-25"
         },
         "accent": "coral"
       },
       {
-        "id": "heps-operation-20261223",
-        "category": "科技 · 物理",
-        "headline": "北京高能同步辐射光源正式运行",
-        "headline_en": "Beijing’s high-energy synchrotron begins operations",
-        "summary": "12 月 23 日，高能同步辐射光源通过国家验收并面向全球开放。接近光速的电子在磁场中改变运动方向，产生高亮度 X 射线，帮助研究者观察电池材料内部结构及其变化过程。",
-        "summary_en": "On 23 December, China’s High Energy Photon Source passed national acceptance and opened to global researchers. Magnetic fields deflect near-light-speed electrons, creating bright X-rays that reveal changes inside materials such as batteries.",
+        "id": "lake-phosphorus-20261224",
+        "category": "科技 · 生态",
+        "headline": "为什么春季藻华会提前？",
+        "headline_en": "Why are spring algal blooms starting earlier?",
+        "summary": "中科院 12 月 24 日介绍抚仙湖研究：升温改变水体分层和上下层交换的时间，进而改变表层磷酸盐供应。70 年的重建数据显示，春季藻华平均每十年提前约 4 天。",
+        "summary_en": "On 24 December, Chinese Academy of Sciences researchers described how warming changes seasonal lake stratification and water mixing, shifting phosphate supply near the surface. A 70-year reconstruction for Fuxian Lake estimates that spring algal blooms begin about four days earlier per decade.",
         "source": {
-          "name": "中国科学院高能物理研究所",
-          "url": "https://www.ihep.cas.cn/xwdt2022/rd/202612/t20261223_8328453.html",
-          "published": "2026-12-23"
+          "name": "中国科学院南京地理与湖泊研究所",
+          "url": "https://www.cas.cn/syky/202612/t20261214_5126410.shtml",
+          "published": "2026-12-24"
         },
         "accent": "gold"
       },
       {
-        "id": "plastic-nutrients-20261224",
-        "category": "科技 · 生物工程",
-        "headline": "废塑料能变成营养物质吗？",
-        "headline_en": "Can plastic waste become nutrients?",
-        "summary": "MIT 12 月 24 日报道，团队先将废塑料分解成较小的有机酸，再利用经过基因改造的细菌将其转化为维生素 B2、β-胡萝卜素和蛋白质。实验展示了新的废物利用途径；用于食品尚需安全评估。",
-        "summary_en": "MIT reported on 24 December that engineers broke plastic waste into small organic acids and used modified bacteria to make vitamin B2, beta-carotene and proteins. Food applications still require safety checks.",
+        "id": "liquid-crystal-memory-20261222",
+        "category": "科技 · 材料",
+        "headline": "液晶中的缺陷也能保存信息",
+        "headline_en": "Liquid crystal defects could store information",
+        "summary": "科罗拉多大学 12 月 22 日介绍，研究人员用激光在液晶中改变微观排列，形成不同且断电后仍稳定的图案。利用这些图案编码信息，为柔软材料中的低能耗存储提供了新思路。",
+        "summary_en": "On 22 December, CU Boulder described experiments using lasers to rearrange microscopic patterns in liquid crystals. The patterns remain stable without electricity. Encoding data in these patterns offers a possible route to low-energy memory in soft materials.",
         "source": {
-          "name": "麻省理工学院",
-          "url": "https://news.mit.edu/2026/mit-engineers-turn-plastic-waste-into-food-ingredients-1224",
-          "published": "2026-12-24"
+          "name": "科罗拉多大学博尔德分校",
+          "url": "https://www.colorado.edu/today/2026/12/22/phase-matter-discovered-more-century-ago-could-help-make-computers-more-energy-efficient",
+          "published": "2026-12-22"
         },
         "accent": "aqua"
       },
       {
-        "id": "single-shot-learning-20261223",
-        "category": "科技 · 神经科学",
-        "headline": "大脑为什么能迅速学会新事物？",
-        "headline_en": "How can the brain learn something new so quickly?",
-        "summary": "12 月 23 日发表的研究发现，小鼠视觉皮层的部分神经元会出现持续较久的电信号，强化同时活跃的突触连接。阻断该信号后，小鼠无法学会实验中新的视频与奖励的关联，为快速学习提供了机制线索。",
-        "summary_en": "A 23 December study found that long electrical signals in mouse visual-cortex neurons strengthen active synapses. Blocking these signals prevented mice learning a new video-reward association, suggesting a mechanism for rapid learning.",
+        "id": "fastnet-wavelets-20261217",
+        "category": "科技 · 人工智能",
+        "headline": "让 AI 天气预报看清细雨带",
+        "headline_en": "Helping AI forecasts retain narrow rainbands",
+        "summary": "英国气象局 12 月 17 日介绍 FastNet v2：训练时不仅比较预测误差，还用小波变换识别不同尺度的天气结构及其位置。这让模型保留窄雨带等细节，同时维持大尺度天气形势。",
+        "summary_en": "On 17 December, the UK Met Office described FastNet v2. Its training uses wavelets to assess weather features at different scales and locations, rather than just overall prediction error. This helps preserve narrow rainbands alongside large-scale circulation patterns.",
         "source": {
-          "name": "麻省理工学院",
-          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
-          "published": "2026-12-23"
+          "name": "英国气象局",
+          "url": "https://www.metoffice.gov.uk/blog/2026/preserving-weather-patterns-across-scales-with-fastnet-v2",
+          "published": "2026-12-17"
         },
         "accent": "coral"
       }
     ]
   },
   "weekly": {
-    "week": "2026-W52",
-    "previous_week": "2026-W51",
+    "week": "2026-W53",
+    "previous_week": "2026-W52",
     "previous_answers": [
-      {
-        "id": "consecutive-positive-odds-2026-w51",
-        "subject": "入门 · 哪些数能用连续奇数凑出来？",
-        "subject_en": "Starter · Sums of consecutive odd numbers",
-        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
-        "headline": "21 可以写成 5＋7＋9；22 可以吗？找出所有能写成至少两个连续正奇数之和的正整数，并证明没有漏掉。",
-        "headline_en": "Since 21 = 5 + 7 + 9, can you write 22 in the same way? Classify the positive integers that are sums of at least two consecutive positive odd numbers, and prove your classification.",
-        "result": "恰好是 4 的正倍数与奇合数。",
-        "result_en": "Exactly the positive multiples of 4 and the odd composite numbers.",
-        "explanation": "长度为 k 的和可写成 k(k+2r)，r≥0。偶数长度必得到 4 的倍数，任意 4 的正倍数都可用两项写出；奇数长度得到奇合数，反过来用一对从小到大的奇因数就能构造。22 不行。",
-        "explanation_en": "A run of k terms sums to k(k+2r), where r≥0. Use two terms for multiples of 4, and an odd factor pair for odd composites. 22 is not possible.",
-        "accent": "gold",
-        "visual": "question"
-      },
-      {
-        "id": "battery-test-order-2026-w51",
-        "subject": "挑战 · 先试哪节电池？",
-        "subject_en": "Challenge · Which battery should you test first?",
-        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
-        "headline": "三节电池可独立测试。A、B、C 的测试时间分别为 4、1、5 秒，能用的概率分别为 50%、25%、80%，彼此独立。找到第一节能用的就停，否则测完三节。怎样排顺序能让平均测试时间最短？能给任意多节电池找一个通用规则吗？",
-        "headline_en": "Batteries A, B and C take 4, 1 and 5 seconds to test, and work with independent probabilities of 50%, 25% and 80%, respectively. Stop at the first working battery or after all three tests. Which order minimises the expected time? Find a rule for any number of batteries.",
-        "result": "B → C → A，平均 5.35 秒。",
-        "result_en": "Test B, then C, then A: the expected time is 5.35 seconds.",
-        "explanation": "比较相邻两节的先后：若测试时间为 t、可用概率为 p，应把 p/t 较大的排在前面。",
-        "explanation_en": "Swapping neighbouring tests shows that they should be ordered by decreasing probability of working per second of test time.",
-        "accent": "aqua",
-        "visual": "question"
-      },
-      {
-        "id": "pairwise-averaging-2026-w51",
-        "subject": "拓展 · 一次平均两个，最后能全相等吗？",
-        "subject_en": "Stretch · Can pairwise averaging make every card equal?",
-        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
-        "headline": "三张卡上写着 0、0、3。每次任选两张，把两张的数都改成它们的平均数。能在有限步内让三张相等吗？如果有 n 张卡，哪些 n 能保证任意一组整数都可以这样变得全相等？",
-        "headline_en": "Three cards show 0, 0 and 3. In one move, replace the numbers on any two cards with their average. Can you make all three equal in finitely many moves? For which values of n does this work for every starting list of n integers?",
-        "result": "0、0、3 不可能在有限步内相等。",
-        "result_en": "The cards 0, 0, 3 cannot all reach 1: every entry remains an integer multiple of 3 divided by a power of 2.",
-        "explanation": "平均值必须是 1，但从 0、0、3 出发，每个数始终可写成 3 的整数倍除以 2 的幂。一般地，能保证成功的 n 恰为 2 的幂：必要性看 0、…、0、1；充分性把两半各自平均，再跨两半一一配对平均。",
-        "explanation_en": "In general, exactly the powers of 2 work. A single 1 among zeros proves necessity; averaging each half and then matching entries across the two halves proves sufficiency.",
-        "accent": "coral",
-        "visual": "question"
-      }
-    ],
-    "challenges": [
       {
         "id": "grid-diagonal-2026-w52",
         "subject": "入门 · 一条对角线穿过多少格？",
@@ -156,9 +112,12 @@
         "headline": "在 6×9 的方格纸上，从左下角画到右上角。线段穿过多少个小格的内部？不把只碰到顶点的小格算进去。推广到任意 m×n 方格纸，并证明你的公式。",
         "headline_en": "On a 6×9 grid, draw the diagonal from bottom left to top right. How many square interiors does it cross? Do not count squares touched only at a corner. Find and prove a formula for an m×n grid.",
         "accent": "gold",
-        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
-        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
-        "visual": "question"
+        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
+        "visual": "question",
+        "result": "12 格；一般为 m+n−gcd(m,n)。",
+        "result_en": "12 squares; in general, m+n−gcd(m,n).",
+        "explanation": "内部横竖格线有 m−1 与 n−1 条，初始算 1 格。对角线经过 gcd(m,n)−1 个内部格点，每个格点处同时跨过一横一竖，须减去一次重复计数。",
+        "explanation_en": "Start in one cell and count crossings of the m−1 and n−1 interior grid lines. At each of the gcd(m,n)−1 interior lattice points, a horizontal and vertical crossing coincide, so subtract one."
       },
       {
         "id": "waiting-allowance-2026-w52",
@@ -167,9 +126,12 @@
         "headline": "两人独立地在 12:00 至 13:00 之间均匀随机到达。先到的人最多等自己分到的时长。两人的等待时长加起来是 30 分钟。怎么分配，才能让见面的概率最大？如果总时长改成 T 分钟（0≤T≤60），最大概率是多少？",
         "headline_en": "Two people arrive independently and uniformly at random between noon and 1 pm. Whoever arrives first waits up to their allotted time. Their waiting allowances add to 30 minutes. How should they split the time to maximise the chance of meeting? What is the maximum if the total is T minutes, with 0≤T≤60?",
         "accent": "aqua",
-        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
-        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
-        "visual": "question"
+        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
+        "visual": "question",
+        "result": "各等 15 分钟；最大概率 7/16。",
+        "result_en": "Wait 15 minutes each; the maximum is 7/16.",
+        "explanation": "设等待为 a,b，a+b=T。60×60 正方形内两块错过区域面积为 (60−a)²/2、(60−b)²/2。固定和时平方和在 a=b 最小，故最大概率 T/60−T²/14400；T=30 得 7/16。",
+        "explanation_en": "For a+b=T, the two missed-meeting triangles have areas (60−a)²/2 and (60−b)²/2 in a 60×60 square. Their sum is smallest at a=b. Thus Pmax=T/60−T²/14400, or 7/16 for T=30."
       },
       {
         "id": "two-step-champions-2026-w52",
@@ -177,6 +139,44 @@
         "subject_en": "Stretch · Two-step champions",
         "headline": "联赛里每对选手比一场，没有平局。若一位选手对其他每个人都能直接击败，或能找到一位自己击败过、且击败过对方的中间人，就叫「两步冠军」。证明至少有一位两步冠军。能恰好有两位吗？",
         "headline_en": "Every pair of players meets once; there are no draws. A two-step champion has, for every other player, either beaten them directly or beaten someone who beat them. Prove at least one exists. Can there be exactly two?",
+        "accent": "coral",
+        "eyebrow": "上周揭晓 / LAST WEEK’S ANSWERS",
+        "visual": "question",
+        "result": "至少一位，且不可能恰有两位。",
+        "result_en": "At least one exists; exactly two is impossible.",
+        "explanation": "胜场最多者必是两步冠军，否则某对手击败他及所有被他击败者，胜场更多。从击败某人的选手中，挑出组内胜场最多者，也能两步到达所有人。若恰有两位冠军，取其中击败另一位的那位；他不可能全胜，用此法可找到第三位。",
+        "explanation_en": "The player with most wins is a champion: an unreachable opponent would have more wins. Among those who beat a player, a maximum-win player within that group can reach everyone in two steps. If exactly two champions existed, the one who beat the other could not be unbeaten; this rule would give a third."
+      }
+    ],
+    "challenges": [
+      {
+        "id": "integer-product-2026-w53",
+        "subject": "入门 · 怎样切，乘积最大？",
+        "subject_en": "Starter · Splitting for the largest product",
+        "headline": "一根长 10 厘米的木条，切成至少两段，每段长度都是正整数厘米。怎样切，才能使各段长度的乘积最大？不计各段排列顺序，最优切法唯一吗？若长度为任意整数 n≥5，又该怎样切？",
+        "headline_en": "Cut a 10 cm stick into at least two pieces of positive integer lengths in centimetres. How can you maximise the product of the lengths? Is the optimal split unique (ignoring order)? Find the optimum for any integer n≥5.",
+        "accent": "gold",
+        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
+        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
+        "visual": "question"
+      },
+      {
+        "id": "last-colour-2026-w53",
+        "subject": "挑战 · 盒中最后还剩几个球？",
+        "subject_en": "Challenge · How many balls remain?",
+        "headline": "袋里有 4 个红球、3 个蓝球，随机逐个取出且不放回。当袋里第一次只剩一种颜色时就停止。平均剩多少个球？若起初有 r 个红球和 b 个蓝球（r,b≥1），结果又是什么？",
+        "headline_en": "A bag contains 4 red and 3 blue balls. Draw uniformly at random without replacement, stopping as soon as only one colour remains. How many balls remain on average? Find a formula for r red and b blue balls, where r,b≥1.",
+        "accent": "aqua",
+        "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
+        "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
+        "visual": "question"
+      },
+      {
+        "id": "rectangle-free-2026-w53",
+        "subject": "拓展 · 不让四个标记组成矩形",
+        "subject_en": "Stretch · Marking without rectangles",
+        "headline": "在 7×7 的方格纸上标记一些小格，要求任何两行和两列交出的四个小格不能全部被标记。最多能标记几个格子？给出一种达到上限的排法，并证明不可能更多。",
+        "headline_en": "Mark some cells of a 7×7 grid. No two rows and two columns may have all four intersection cells marked. What is the greatest number of cells you can mark? Give a construction and prove optimality.",
         "accent": "coral",
         "eyebrow": "每周思考题 / WEEKLY CHALLENGE",
         "origin": "教学自编题面 · 参照牛剑数学面试风格，非官方真题",
@@ -187,15 +187,15 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-25 review v1"
+      "edition": "2026-12-28 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-25 review v1"
+      "edition": "2026-12-28 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-24T14:30:47.000Z",
-      "approved_edition": "2026-12-25 review v1"
+      "recorded_at": "2026-12-27T13:50:10.000Z",
+      "approved_edition": "2026-12-28 review v1"
     }
   }
 }
