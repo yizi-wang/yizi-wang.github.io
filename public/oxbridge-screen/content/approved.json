@@ -2,8 +2,8 @@
   "schema_version": 2,
   "status": "approved",
   "demo": false,
-  "content_date": "2026-12-30",
-  "edition": "2026-12-30 review v1",
+  "content_date": "2026-12-31",
+  "edition": "2026-12-31 review v1",
   "display": {
     "brand_cn": "牛剑学院",
     "brand_en": "OXBRIDGE ACADEMY",
@@ -12,90 +12,90 @@
   },
   "daily": {
     "eyebrow": "每日简报 / DAILY BRIEF",
-    "headline": "12月30日\n每日简报",
+    "headline": "12月31日\n每日简报",
     "headline_en": "DAILY BRIEF",
     "items": [
       {
-        "id": "tariff-20261228",
-        "category": "时事 · 贸易",
-        "headline": "2027 年进口关税将调整",
-        "headline_en": "China revises import tariffs for 2027",
-        "summary": "财政部 12 月 28 日公布，明年起 936 项商品将适用低于最惠国税率的暂定进口税率，包括燃料电池关键零件、人工晶状体等商品。降低进口环节的税负，有助于扩大原材料和医疗产品的供给。",
-        "summary_en": "On 28 December, China announced that 936 types of goods will face provisional import tariffs below most-favoured-nation rates from January 2027. These include fuel-cell components and artificial lenses. Reduced import costs can help broaden access to industrial inputs and medical products.",
+        "id": "trade-in-20261230",
+        "category": "时事 · 民生",
+        "headline": "2027 年首批“两新”资金下达",
+        "headline_en": "China releases first 2027 renewal funds",
+        "summary": "国家发改委 12 月 30 日公布，首批约 490 亿元资金支持约 2500 个设备更新项目，另有 400 亿元支持消费品以旧换新。政策通过更新电梯、医疗教育设备及支持消费换新，兼顾公共安全与扩大内需。",
+        "summary_en": "On 30 December, China announced about RMB 49 billion for roughly 2,500 equipment renewal projects and RMB 40 billion for consumer trade-ins. The measures aim to improve public facilities and stimulate domestic demand.",
         "source": {
-          "name": "财政部",
-          "url": "https://gss.mof.gov.cn/gzdt/zhengcejiedu/202612/t20261228_4007459.htm",
-          "published": "2026-12-28"
+          "name": "国家发展改革委",
+          "url": "https://www.ndrc.gov.cn/fggz/202612/t20261230_1410936.html",
+          "published": "2026-12-30"
         },
         "accent": "gold"
       },
       {
-        "id": "tokyo-cpi-20261225",
+        "id": "hk-exports-20261228",
         "category": "时事 · 经济",
-        "headline": "东京物价同比上涨 3.1%",
-        "headline_en": "Tokyo consumer prices rise 3.1%",
-        "summary": "日本统计局 12 月 25 日公布东京 23 区 12 月中旬物价初值：同比上涨 3.1%；扣除生鲜食品和能源后仍上涨 2.6%。不同口径可以帮助区分波动较大的商品价格与更广泛的物价变化。",
-        "summary_en": "Japan’s statistics bureau reported on 25 December that preliminary December consumer prices in Tokyo’s 23 wards rose 3.1% year on year. Excluding fresh food and energy, prices rose 2.6%. Comparing these measures helps distinguish volatile prices from broader inflation.",
+        "headline": "香港 11 月货物出口额同比增长 43.3%",
+        "headline_en": "Hong Kong's November exports rise 43.3%",
+        "summary": "香港统计处 12 月 28 日公布，11 月货物出口额同比增长 43.3%，进口额增长 36.9%。港府指出，人工智能相关电子产品需求是主要推动力。出口额的增长体现了全球技术投资如何带动供应链贸易。",
+        "summary_en": "On 28 December, Hong Kong reported year-on-year growth of 43.3% in the value of goods exports and 36.9% in imports for November. Officials cited demand for AI-related electronics as a major driver, illustrating how technology investment shapes supply-chain trade.",
         "source": {
-          "name": "日本统计局",
-          "url": "https://www.stat.go.jp/data/cpi/sokuhou/tsuki/pdf/kubu.pdf?date=20261225#page=1",
-          "published": "2026-12-25"
+          "name": "香港政府统计处",
+          "url": "https://www.info.gov.hk/gia/general/202612/28/P2026122800307.htm",
+          "published": "2026-12-28"
         },
         "accent": "aqua"
       },
       {
-        "id": "ai-bill-20261228",
-        "category": "时事 · 法治",
-        "headline": "人工智能法草案进入初审",
-        "headline_en": "China’s AI bill enters first reading",
-        "summary": "12 月 28 日，人工智能法草案首次提请全国人大常委会审议，共 6 章 81 条。草案提出按 AI 的类别和风险分级治理，鼓励技术应用，并规定安全义务，尝试在创新和风险之间建立制度框架。",
-        "summary_en": "On 28 December, China’s legislature began reviewing a proposed AI law with 81 articles across six chapters. The bill proposes governance by category and risk level, supports AI adoption and defines safety obligations, aiming to balance innovation and risk.",
+        "id": "eudr-20261230",
+        "category": "时事 · 环境",
+        "headline": "欧盟零毁林规则开始分阶段实施",
+        "headline_en": "EU deforestation rules enter phased application",
+        "summary": "12 月 30 日起，欧盟零毁林法规适用于大中型企业及部分小型木材经营者。咖啡、可可、棕榈油等相关产品须证明其来源土地在 2020 年 12 月 31 日之后未遭毁林。通过产地坐标和供应链追溯保护森林。",
+        "summary_en": "From 30 December, the EU's deforestation regulation applies to large and medium-sized firms and certain small timber operators. Covered products such as coffee, cocoa and palm oil must be shown to come from land not deforested after the legal cut-off of 31 December 2020. Traceability links supply chains to forest protection.",
         "source": {
-          "name": "新华网／数字中国建设峰会",
-          "url": "https://www.digitalchina.gov.cn/2026/xwzx/szkx/202612/t20261228_5409280.htm",
-          "published": "2026-12-28"
+          "name": "欧盟委员会",
+          "url": "https://environment.ec.europa.eu/news/commission-opens-new-eudr-repositories-help-firms-prepare-2026-12-11_en",
+          "published": "2026-12-11"
         },
         "accent": "coral"
       },
       {
-        "id": "methane-methanol-20261228",
-        "category": "科技 · 化学",
-        "headline": "金铜催化剂将甲烷转化为甲醇",
-        "headline_en": "Gold–copper catalyst converts methane into methanol",
-        "summary": "中科院 12 月 28 日介绍新型催化剂：金位点生成过氧化氢，铜位点促进其参与甲烷氧化。在优化实验条件下，液态含氧有机产物中甲醇选择性达到 98%，为天然气原料转化为更易运输的化工品提供新思路。",
-        "summary_en": "On 28 December, CAS described a catalyst in which gold sites generate hydrogen peroxide and copper sites help use it to oxidise methane. Under optimised laboratory conditions, methanol made up 98% by selectivity among liquid oxygenated organic products, suggesting a route to useful chemicals from natural gas.",
+        "id": "perovskite-20261229",
+        "category": "科技 · 能源",
+        "headline": "分段闪光让太阳能薄膜更均匀",
+        "headline_en": "Pulsed light improves solar-cell films",
+        "summary": "中科院 12 月 29 日介绍，团队将一次强闪光分成多个短脉冲，让钙钛矿薄膜在间隔时散热，降低峰值温度和应力。实验制得的 10.2 平方厘米太阳能组件效率达 21.51%，为扩大薄膜面积又保持效率提供新方法。",
+        "summary_en": "On 29 December, CAS reported a technique that splits an intense light flash into short pulses, allowing a perovskite film to cool between them and reducing peak temperature and stress. A 10.2 cm² experimental solar module achieved 21.51% efficiency, suggesting a route to scaling up films with less performance loss.",
         "source": {
           "name": "中国科学院",
-          "url": "https://www.cas.cn/syky/202612/t20261216_5126592.shtml",
-          "published": "2026-12-28"
+          "url": "https://www.cas.cn/syky/202612/t20261228_5127470.shtml",
+          "published": "2026-12-29"
         },
         "accent": "gold"
       },
       {
-        "id": "cortical-learning-20261223",
-        "category": "科技 · 脑科学",
-        "headline": "大脑如何快速建立新联系？",
-        "headline_en": "How does the brain form new associations quickly?",
-        "summary": "MIT 12 月 23 日报道小鼠实验：当视觉皮层神经元出现持续较长的电压变化时，当时活跃的突触连接迅速增强。阻断该信号后，小鼠无法学习新视频与奖励的联系，为快速学习提供了新的神经机制解释。",
-        "summary_en": "On 23 December, MIT reported mouse experiments in which prolonged voltage changes in visual-cortex neurons rapidly strengthened nearby active synaptic inputs. Blocking these signals prevented mice from learning new video–reward associations, revealing a neural mechanism for rapid learning.",
+        "id": "plateau-convection-20261230",
+        "category": "科技 · 地球科学",
+        "headline": "卫星追踪高原雷暴云团",
+        "headline_en": "Satellites track storms over the Tibetan Plateau",
+        "summary": "中科院 12 月 30 日报道，团队用红外卫星与自动追踪算法识别 5277 个夏季深对流系统。它们平均在当地下午两至三点开始形成，持续合并超过四小时与云团组织化有关，为高原暴雨预警提供新依据。",
+        "summary_en": "On 30 December, CAS reported that infrared satellite observations and automated tracking identified 5,277 summertime deep-convection systems. They began on average around 2–3 pm local time. Sustained merging beyond four hours was linked to more organised storms, informing future heavy-rain warnings.",
         "source": {
-          "name": "MIT News",
-          "url": "https://news.mit.edu/2026/study-may-explain-how-adult-brain-can-learn-new-information-quickly-1223",
-          "published": "2026-12-23"
+          "name": "中国科学院",
+          "url": "https://www.cas.cn/syky/202612/t20261228_5127468.shtml",
+          "published": "2026-12-30"
         },
         "accent": "aqua"
       },
       {
-        "id": "kagome-magnet-20261222",
-        "category": "科技 · 物理",
-        "headline": "为何磁场增强，磁化却停在 5/9？",
-        "headline_en": "Why does magnetisation plateau at 5/9?",
-        "summary": "中科院 12 月 22 日介绍，研究团队在最高 120 特斯拉的磁场实验中，发现由相连三角形构成的笼目量子磁体，在一段磁场范围内磁化强度保持为饱和值的 5/9。这种平台源于大量自旋的集体量子行为。",
-        "summary_en": "On 22 December, CAS described experiments reaching 120 tesla on a kagome quantum magnet, whose lattice consists of interconnected triangles. Across a range of fields, its magnetisation stayed at 5/9 of saturation. This plateau reflects collective quantum behaviour of interacting spins.",
+        "id": "oral-immune-20261223",
+        "category": "科技 · 生物",
+        "headline": "癌变前数年，免疫细胞已出现变化",
+        "headline_en": "Immune changes emerge years before cancer",
+        "summary": "《自然》12 月 23 日发表研究，科学家回顾口腔癌前病变的组织样本，发现后来发展成癌症的病变中，特定 T 细胞早在癌变前数年便聚集在异常上皮细胞附近。这种空间分布可能为识别高风险病变提供线索。",
+        "summary_en": "A Nature study published on 23 December examined earlier tissue samples from oral precancerous lesions. In lesions that later became invasive cancer, specific T cells clustered near abnormal epithelial cells years beforehand. This spatial pattern offers a potential clue for identifying high-risk lesions.",
         "source": {
-          "name": "中国科学院",
-          "url": "https://www.cas.cn/syky/202612/t20261221_5126801.shtml",
-          "published": "2026-12-22"
+          "name": "Nature",
+          "url": "https://doi.org/10.1038/s41586-026-11460-0",
+          "published": "2026-12-23"
         },
         "accent": "coral"
       }
@@ -187,15 +187,15 @@
   "review": {
     "content_acceptance": {
       "accepted": true,
-      "edition": "2026-12-30 review v1"
+      "edition": "2026-12-31 review v1"
     },
     "publication_approval": {
       "approved": true,
-      "edition": "2026-12-30 review v1"
+      "edition": "2026-12-31 review v1"
     },
     "publication_record": {
-      "recorded_at": "2026-12-29T13:48:20.000Z",
-      "approved_edition": "2026-12-30 review v1"
+      "recorded_at": "2026-12-30T12:50:52.000Z",
+      "approved_edition": "2026-12-31 review v1"
     }
   }
 }
